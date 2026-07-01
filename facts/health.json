@@ -1,0 +1,702 @@
+[
+  {
+    "id": "A001",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse has a large heart and lungs to support athletic movement."
+  },
+  {
+    "id": "A002",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's hoof is made mostly of keratin, the same structural protein family found in human nails."
+  },
+  {
+    "id": "A003",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 The frog is the V-shaped structure on the underside of the hoof."
+  },
+  {
+    "id": "A004",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The hoof wall protects sensitive inner structures of the foot."
+  },
+  {
+    "id": "A005",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The coffin bone sits inside the hoof capsule."
+  },
+  {
+    "id": "A006",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 The pastern helps absorb shock between the hoof and the leg."
+  },
+  {
+    "id": "A007",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The fetlock is often compared to a human knuckle, but it is not an ankle."
+  },
+  {
+    "id": "A008",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The cannon bone is a major bone in the lower leg."
+  },
+  {
+    "id": "A009",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 The hock is a powerful joint in the hind leg."
+  },
+  {
+    "id": "A010",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The stifle is a hind-leg joint roughly comparable to a human knee."
+  },
+  {
+    "id": "A011",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's real knee is on the front leg and is anatomically closer to a human wrist."
+  },
+  {
+    "id": "A012",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Horses have no collarbone, which allows a long stride but makes shoulder muscles very important."
+  },
+  {
+    "id": "A013",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's back carries weight best when the core and topline muscles are conditioned."
+  },
+  {
+    "id": "A014",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The withers are part of the horse's shoulder area and help hold a saddle in place."
+  },
+  {
+    "id": "A015",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's neck helps with balance during movement."
+  },
+  {
+    "id": "A016",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The mane grows from the crest of the neck."
+  },
+  {
+    "id": "A017",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The tail is an extension of the spine with long hair growing from the dock."
+  },
+  {
+    "id": "A018",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Horses have a small stomach compared with their overall body size."
+  },
+  {
+    "id": "A019",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses are hindgut fermenters, meaning much fiber digestion happens in the cecum and colon."
+  },
+  {
+    "id": "A020",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The cecum acts like a fermentation vat for plant fiber."
+  },
+  {
+    "id": "A021",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Sudden feed changes can disrupt the horse's digestive system."
+  },
+  {
+    "id": "A022",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses produce saliva while chewing, which helps buffer stomach acid."
+  },
+  {
+    "id": "A023",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Long-stem forage encourages chewing and saliva production."
+  },
+  {
+    "id": "A024",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's incisors are used for biting off grass."
+  },
+  {
+    "id": "A025",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's molars and premolars grind fibrous food."
+  },
+  {
+    "id": "A026",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horse teeth wear down from grinding plants and grit."
+  },
+  {
+    "id": "A027",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Horse teeth continue erupting for much of the horse's life."
+  },
+  {
+    "id": "A028",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Dental points can develop and may need veterinary dental care."
+  },
+  {
+    "id": "A029",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Wolf teeth are small teeth that some horses have in front of the cheek teeth."
+  },
+  {
+    "id": "A030",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Canine teeth are more common in male horses than mares."
+  },
+  {
+    "id": "A031",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's eyes are placed on the sides of the head for wide vision."
+  },
+  {
+    "id": "A032",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses have both monocular and binocular vision zones."
+  },
+  {
+    "id": "A033",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's horizontal pupil helps with scanning the horizon."
+  },
+  {
+    "id": "A034",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses have a third eyelid that helps protect the eye."
+  },
+  {
+    "id": "A035",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's ears contain many muscles that allow expressive movement."
+  },
+  {
+    "id": "A036",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 The nostrils expand during exercise to move more air."
+  },
+  {
+    "id": "A037",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses are obligate nasal breathers."
+  },
+  {
+    "id": "A038",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's guttural pouches are air-filled structures unique to equids and a few related animals."
+  },
+  {
+    "id": "A039",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Horses use large muscles in the hindquarters for propulsion."
+  },
+  {
+    "id": "A040",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The gluteal muscles help drive the hind end forward."
+  },
+  {
+    "id": "A041",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Tendons connect muscle to bone."
+  },
+  {
+    "id": "A042",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Ligaments connect bone to bone."
+  },
+  {
+    "id": "A043",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The superficial digital flexor tendon helps support and move the lower limb."
+  },
+  {
+    "id": "A044",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The deep digital flexor tendon runs down the limb and attaches near the coffin bone."
+  },
+  {
+    "id": "A045",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 The suspensory ligament helps support the fetlock."
+  },
+  {
+    "id": "A046",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's skin can twitch to shake off insects."
+  },
+  {
+    "id": "A047",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Chestnuts are small callus-like growths on the inside of a horse's legs."
+  },
+  {
+    "id": "A048",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Ergots are small growths behind the fetlock in many horses."
+  },
+  {
+    "id": "A049",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses can develop calluses where tack rubs if equipment does not fit properly."
+  },
+  {
+    "id": "A050",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's coat can help insulate against cold."
+  },
+  {
+    "id": "A051",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Sweat evaporating from the coat helps cool the horse."
+  },
+  {
+    "id": "A052",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Lather from sweat comes from proteins and surfactants in horse sweat."
+  },
+  {
+    "id": "A053",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's normal resting respiration is much slower than during hard exercise."
+  },
+  {
+    "id": "A054",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's pulse can be felt under the jaw, behind the elbow, or near the fetlock arteries."
+  },
+  {
+    "id": "A055",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Digital pulses in the foot can become stronger with inflammation or hoof pain."
+  },
+  {
+    "id": "A056",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Laminitis involves inflammation and damage in the structures that connect hoof wall and coffin bone."
+  },
+  {
+    "id": "A057",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Founder is often used to describe severe or chronic consequences of laminitis."
+  },
+  {
+    "id": "A058",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Colic means abdominal pain and can have many causes."
+  },
+  {
+    "id": "A059",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Choke in horses is an esophageal blockage, not an airway blockage like in humans."
+  },
+  {
+    "id": "A060",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Horses cannot vomit easily because of anatomical features of the stomach and esophagus."
+  },
+  {
+    "id": "A061",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's spleen can store and release red blood cells during exertion."
+  },
+  {
+    "id": "A062",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The large colon has bends where impactions or gas can sometimes cause problems."
+  },
+  {
+    "id": "A063",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's gut contains microbes that help break down fiber."
+  },
+  {
+    "id": "A064",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Antibiotics, illness, stress, and diet changes can affect gut microbes."
+  },
+  {
+    "id": "A065",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's body condition score helps estimate fat cover."
+  },
+  {
+    "id": "A066",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Cresty neck scoring can help monitor fat deposits in some horses."
+  },
+  {
+    "id": "A067",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Muscle development over the topline can reflect fitness, nutrition, age, and comfort."
+  },
+  {
+    "id": "A068",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses grow most rapidly during early life."
+  },
+  {
+    "id": "A069",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Growth plates close at different ages depending on the bone and individual horse."
+  },
+  {
+    "id": "A070",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Young horses need careful conditioning because their bodies are still developing."
+  },
+  {
+    "id": "A071",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Mares have an approximately 11-month pregnancy."
+  },
+  {
+    "id": "A072",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Foals are born with long legs that help them move quickly soon after birth."
+  },
+  {
+    "id": "A073",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Foal hooves are covered by soft tissue at birth that protects the mare during delivery."
+  },
+  {
+    "id": "A074",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A newborn foal's first milk intake is important for immune protection."
+  },
+  {
+    "id": "A075",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's immune system can respond to vaccines by building protection against disease."
+  },
+  {
+    "id": "A076",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Deworming plans are best based on veterinary guidance and parasite risk."
+  },
+  {
+    "id": "A077",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Fecal egg counts can help guide parasite control programs."
+  },
+  {
+    "id": "A078",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Vaccination needs can vary by region, travel, age, and exposure."
+  },
+  {
+    "id": "A079",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Hoof growth rate can vary with season, nutrition, age, and individual biology."
+  },
+  {
+    "id": "A080",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A balanced trim can affect comfort and movement."
+  },
+  {
+    "id": "A081",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Shoes can protect or support some horses, while others do well barefoot."
+  },
+  {
+    "id": "A082",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The right hoof-care plan depends on the horse, workload, footing, and health."
+  },
+  {
+    "id": "A083",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Saddle fit can affect comfort, behavior, and performance."
+  },
+  {
+    "id": "A084",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Pain can show up as behavior changes, training problems, or reluctance to move."
+  },
+  {
+    "id": "A085",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A lame horse is showing abnormal movement that may come from pain, weakness, or mechanical issues."
+  },
+  {
+    "id": "A086",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Flexion tests are one tool veterinarians may use during lameness exams."
+  },
+  {
+    "id": "A087",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Ultrasound can help evaluate soft tissue injuries."
+  },
+  {
+    "id": "A088",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Radiographs can help evaluate bones and joints."
+  },
+  {
+    "id": "A089",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's temperature, pulse, and respiration are basic health checks."
+  },
+  {
+    "id": "A090",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Knowing a horse's normal vital signs helps spot changes early."
+  },
+  {
+    "id": "A091",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses need gradual conditioning to build tendons, ligaments, muscles, and cardiovascular fitness."
+  },
+  {
+    "id": "A092",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Cooling out after exercise helps bring heart rate and respiration back toward normal."
+  },
+  {
+    "id": "A093",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Dehydration can affect performance, digestion, and overall health."
+  },
+  {
+    "id": "A094",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Electrolytes can matter after heavy sweating, especially in heat or long work."
+  },
+  {
+    "id": "A095",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's diet should be matched to age, workload, health, and forage quality."
+  },
+  {
+    "id": "A096",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Too much rich feed can be risky for some horses."
+  },
+  {
+    "id": "A097",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Pasture quality changes with season, weather, and management."
+  },
+  {
+    "id": "A098",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Senior horses may need soaked feed or special diets if chewing becomes difficult."
+  },
+  {
+    "id": "A099",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Veterinary advice is important when a horse stops eating, acts painful, or shows signs of colic."
+  },
+  {
+    "id": "A100",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horse anatomy is full of tradeoffs: speed, size, digestion, and survival all shaped the modern horse."
+  }
+]

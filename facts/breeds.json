@@ -1,0 +1,702 @@
+[
+  {
+    "id": "B001",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Arabian is one of the oldest modern horse breeds and is famous for endurance and a refined head shape."
+  },
+  {
+    "id": "B002",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Arabians show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B003",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The American Quarter Horse is named for its speed over short quarter-mile races."
+  },
+  {
+    "id": "B004",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 American Quarter Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B005",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Thoroughbred is the main breed used in flat racing around the world."
+  },
+  {
+    "id": "B006",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Thoroughbreds show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B007",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Friesian is known for a black coat, thick mane, feathered legs, and dramatic movement."
+  },
+  {
+    "id": "B008",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Friesians show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B009",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Clydesdale is a Scottish draft breed famous for size, feathering, and powerful pulling ability."
+  },
+  {
+    "id": "B010",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Clydesdales show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B011",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Shire is one of the tallest horse breeds in the world."
+  },
+  {
+    "id": "B012",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Shires show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B013",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Percheron is a French draft breed known for strength and surprising elegance."
+  },
+  {
+    "id": "B014",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Percherons show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B015",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Belgian Draft is one of the strongest and heaviest draft breeds."
+  },
+  {
+    "id": "B016",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Belgian Drafts show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B017",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Icelandic Horse is famous for the smooth tölt gait."
+  },
+  {
+    "id": "B018",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Icelandic Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B019",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Norwegian Fjord has a distinctive upright mane often trimmed to show the dark center stripe."
+  },
+  {
+    "id": "B020",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Norwegian Fjords show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B021",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Haflinger is a small chestnut mountain horse with a flaxen mane and tail."
+  },
+  {
+    "id": "B022",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Haflingers show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B023",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Gypsy Vanner is known for heavy feathering, colorful coats, and a compact build."
+  },
+  {
+    "id": "B024",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Gypsy Vanners show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B025",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Mustang descends from horses brought to the Americas by Europeans."
+  },
+  {
+    "id": "B026",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Mustangs show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B027",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Akhal-Teke is known for stamina and a metallic-looking coat sheen in some individuals."
+  },
+  {
+    "id": "B028",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Akhal-Tekes show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B029",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Andalusian is a Spanish breed known for collection, presence, and classical riding."
+  },
+  {
+    "id": "B030",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Andalusians show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B031",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Lusitano is a Portuguese breed often used in dressage, working equitation, and bullfighting traditions."
+  },
+  {
+    "id": "B032",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Lusitanos show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B033",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Morgan is an American breed known for versatility and a strong, compact build."
+  },
+  {
+    "id": "B034",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Morgans show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B035",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Appaloosa is famous for spotted coat patterns and striped hooves in many individuals."
+  },
+  {
+    "id": "B036",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Appaloosas show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B037",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The American Paint Horse combines stock-horse type with pinto coat patterns."
+  },
+  {
+    "id": "B038",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 American Paint Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B039",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Tennessee Walking Horse is known for a smooth running walk."
+  },
+  {
+    "id": "B040",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Tennessee Walking Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B041",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Paso Fino is known for a naturally smooth, quick four-beat gait."
+  },
+  {
+    "id": "B042",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Paso Finos show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B043",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Connemara Pony is an Irish pony breed prized for athleticism and hardiness."
+  },
+  {
+    "id": "B044",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Connemara Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B045",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Welsh Pony has several sections and is popular in riding, driving, and children’s mounts."
+  },
+  {
+    "id": "B046",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Welsh Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B047",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Shetland Pony is small but extremely strong for its size."
+  },
+  {
+    "id": "B048",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Shetland Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B049",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Miniature Horse is bred for small size while keeping horse-like proportions."
+  },
+  {
+    "id": "B050",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Miniature Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B051",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Marwari is an Indian breed known for inward-curving ears."
+  },
+  {
+    "id": "B052",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Marwaris show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B053",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Knabstrupper is a Danish spotted breed often used for riding and sport."
+  },
+  {
+    "id": "B054",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Knabstruppers show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B055",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Cleveland Bay is a historic British breed with bay coloring and strong carriage-horse roots."
+  },
+  {
+    "id": "B056",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Cleveland Bays show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B057",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Standardbred is best known for harness racing at the trot or pace."
+  },
+  {
+    "id": "B058",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Standardbreds show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B059",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Rocky Mountain Horse is a gaited American breed often known for smooth riding."
+  },
+  {
+    "id": "B060",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Rocky Mountain Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B061",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Missouri Fox Trotter is named for its comfortable fox trot gait."
+  },
+  {
+    "id": "B062",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Missouri Fox Trotters show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B063",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Lipizzaner is associated with classical dressage and the Spanish Riding School."
+  },
+  {
+    "id": "B064",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Lipizzaners show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B065",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Oldenburg is a warmblood breed popular in dressage and jumping."
+  },
+  {
+    "id": "B066",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Oldenburgs show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B067",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Hanoverian is a German warmblood known for success in Olympic sport."
+  },
+  {
+    "id": "B068",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Hanoverians show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B069",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Dutch Warmblood is a sport horse breed known for dressage, jumping, and eventing."
+  },
+  {
+    "id": "B070",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Dutch Warmbloods show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B071",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Selle Français is a French sport horse often seen in show jumping."
+  },
+  {
+    "id": "B072",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Selle Françaiss show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B073",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Trakehner is a light warmblood breed with a strong sport-horse tradition."
+  },
+  {
+    "id": "B074",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Trakehners show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B075",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Irish Draught is a sturdy Irish breed used in riding, hunting, and crossing for sport horses."
+  },
+  {
+    "id": "B076",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Irish Draughts show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B077",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Irish Sport Horse is especially well known in eventing."
+  },
+  {
+    "id": "B078",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Irish Sport Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B079",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The New Forest Pony is a British native pony breed from southern England."
+  },
+  {
+    "id": "B080",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 New Forest Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B081",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Dartmoor Pony is a hardy British pony from Dartmoor."
+  },
+  {
+    "id": "B082",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Dartmoor Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B083",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Exmoor Pony is one of Britain’s ancient native pony breeds."
+  },
+  {
+    "id": "B084",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Exmoor Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B085",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Fell Pony is a northern English pony breed historically used as a pack and riding pony."
+  },
+  {
+    "id": "B086",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Fell Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B087",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Dales Pony is a strong British pony breed known for stamina and substance."
+  },
+  {
+    "id": "B088",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Dales Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B089",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Hackney Horse is known for flashy, high-stepping harness movement."
+  },
+  {
+    "id": "B090",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Hackney Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B091",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Saddlebred is an American breed famous for show-ring presence and high action."
+  },
+  {
+    "id": "B092",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Saddlebreds show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B093",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The National Show Horse combines Arabian and Saddlebred influence."
+  },
+  {
+    "id": "B094",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 National Show Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B095",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Mangalarga Marchador is a Brazilian gaited breed known for comfortable riding."
+  },
+  {
+    "id": "B096",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Mangalarga Marchadors show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B097",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Criollo is a hardy South American breed known for endurance."
+  },
+  {
+    "id": "B098",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Criollos show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B099",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Falabella is one of the smallest miniature horse breeds."
+  },
+  {
+    "id": "B100",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Falabellas show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  }
+]

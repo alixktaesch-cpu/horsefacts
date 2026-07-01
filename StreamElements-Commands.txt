@@ -1,0 +1,34 @@
+# StreamElements Commands
+Replace YOUR_WORKER_URL with your Cloudflare Worker URL, like:
+https://horsefact-api.yourname.workers.dev
+
+!horsefact
+🐴 $(customapi YOUR_WORKER_URL/random)
+
+!breedfact
+🐎 $(customapi YOUR_WORKER_URL/breeds)
+
+!famoushorse
+⭐ $(customapi YOUR_WORKER_URL/famous)
+
+!racefact
+🏇 $(customapi YOUR_WORKER_URL/racing)
+
+!horsehealth
+🩺 $(customapi YOUR_WORKER_URL/health)
+
+!horsehistory
+📜 $(customapi YOUR_WORKER_URL/history)
+
+!horsegiggle
+😂 $(customapi YOUR_WORKER_URL/funny)
+
+!legendaryhorse
+👑 $(customapi YOUR_WORKER_URL/legendary)
+
+!docsfact
+🎬 $(customapi YOUR_WORKER_URL/docs)
+
+Optional, with visible fact IDs for troubleshooting:
+!horsefactid
+🐴 $(customapi YOUR_WORKER_URL/random?id=true)

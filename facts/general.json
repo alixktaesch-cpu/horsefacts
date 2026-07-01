@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "G001",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can sleep both standing up and lying down."
+  },
+  {
+    "id": "G002",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse uses a stay apparatus in its legs to rest while standing."
+  },
+  {
+    "id": "G003",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "👀 Horses have a very wide field of vision, roughly 350 degrees."
+  },
+  {
+    "id": "G004",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "👁️ Horses have blind spots directly in front of the nose and directly behind the body."
+  },
+  {
+    "id": "G005",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "👂 A horse can move each ear independently to track different sounds."
+  },
+  {
+    "id": "G006",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "👃 Horses rely heavily on smell to investigate food, people, and other horses."
+  },
+  {
+    "id": "G007",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses communicate with body language as much as with sound."
+  },
+  {
+    "id": "G008",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A relaxed horse often has soft eyes, loose lips, and a lowered head."
+  },
+  {
+    "id": "G009",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A pinned-ear expression usually means a horse is annoyed, worried, or warning others away."
+  },
+  {
+    "id": "G010",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Horses are prey animals, so quick reactions are part of their survival toolkit."
+  },
+  {
+    "id": "G011",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐎 Foals can usually stand within about an hour after birth."
+  },
+  {
+    "id": "G012",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🍼 Foals begin nursing soon after standing, which helps them get important early milk called colostrum."
+  },
+  {
+    "id": "G013",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A baby horse of either sex is called a foal."
+  },
+  {
+    "id": "G014",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "👶 A young female horse is called a filly."
+  },
+  {
+    "id": "G015",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "👶 A young male horse is called a colt."
+  },
+  {
+    "id": "G016",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 An adult female horse is called a mare."
+  },
+  {
+    "id": "G017",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 An adult male horse that has not been gelded is called a stallion."
+  },
+  {
+    "id": "G018",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A castrated male horse is called a gelding."
+  },
+  {
+    "id": "G019",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses are herd animals and often feel safer with companions."
+  },
+  {
+    "id": "G020",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Mutual grooming helps horses bond and scratch hard-to-reach places."
+  },
+  {
+    "id": "G021",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can form strong social bonds with other horses, donkeys, ponies, and even humans."
+  },
+  {
+    "id": "G022",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's tail helps swat flies and can also signal mood."
+  },
+  {
+    "id": "G023",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses use their whiskers to sense objects close to the muzzle."
+  },
+  {
+    "id": "G024",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The soft part of a horse's nose is very sensitive."
+  },
+  {
+    "id": "G025",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Horses cannot breathe through their mouths; they are obligate nasal breathers."
+  },
+  {
+    "id": "G026",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "💧 Horses need regular access to clean water to stay healthy."
+  },
+  {
+    "id": "G027",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "💧 Many adult horses drink about 5 to 15 gallons of water per day, depending on weather, work, and diet."
+  },
+  {
+    "id": "G028",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🌾 Horses are grazing animals built to eat small amounts for many hours."
+  },
+  {
+    "id": "G029",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🌿 Grass and hay are the foundation of most healthy horse diets."
+  },
+  {
+    "id": "G030",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🍎 Apples and carrots are treats, not the main meal."
+  },
+  {
+    "id": "G031",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🧂 Many horses are offered salt so they can replace minerals lost through sweat."
+  },
+  {
+    "id": "G032",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses sweat to cool themselves, unlike dogs that rely heavily on panting."
+  },
+  {
+    "id": "G033",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "💤 Horses need REM sleep lying down, even though they can doze while standing."
+  },
+  {
+    "id": "G034",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "😴 Horses often sleep in short naps instead of one long sleep block."
+  },
+  {
+    "id": "G035",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse rolling in dirt can be grooming, stretching, or just enjoying itself."
+  },
+  {
+    "id": "G036",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's coat can grow thicker in winter and shed out in spring."
+  },
+  {
+    "id": "G037",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🌞 Day length is one of the triggers that affects seasonal coat changes."
+  },
+  {
+    "id": "G038",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can recognize familiar people by sight, smell, sound, and routine."
+  },
+  {
+    "id": "G039",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Many horses learn daily schedules quickly, especially feeding time."
+  },
+  {
+    "id": "G040",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🧠 Horses have strong associative learning, which means they connect actions with outcomes."
+  },
+  {
+    "id": "G041",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🧠 Horses can remember training cues for long periods when they are taught consistently."
+  },
+  {
+    "id": "G042",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often notice tiny changes in posture, tension, and voice."
+  },
+  {
+    "id": "G043",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A snort can signal alertness, curiosity, or excitement depending on context."
+  },
+  {
+    "id": "G044",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A nicker is often a friendly, low sound horses use toward familiar horses or people."
+  },
+  {
+    "id": "G045",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A whinny can help a horse call to another horse at a distance."
+  },
+  {
+    "id": "G046",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's facial markings are useful for identification."
+  },
+  {
+    "id": "G047",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Common face markings include stars, stripes, blazes, snips, and bald faces."
+  },
+  {
+    "id": "G048",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Common leg markings include socks, stockings, coronets, and pastern markings."
+  },
+  {
+    "id": "G049",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 Horse coat colors include bay, chestnut, black, gray, palomino, buckskin, roan, and dun."
+  },
+  {
+    "id": "G050",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🎨 Gray horses are usually born darker and lighten as they age."
+  },
+  {
+    "id": "G051",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 A bay horse has a brown body with black points on the mane, tail, legs, and ear edges."
+  },
+  {
+    "id": "G052",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 A chestnut horse has a reddish coat and a mane and tail that are not black."
+  },
+  {
+    "id": "G053",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 A black horse has a black coat, mane, and tail, although sun can fade the coat."
+  },
+  {
+    "id": "G054",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 Palomino describes a golden coat with a white or light mane and tail."
+  },
+  {
+    "id": "G055",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🎨 Buckskin horses usually have tan or gold bodies with black points."
+  },
+  {
+    "id": "G056",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 Roan horses have white hairs mixed through the body coat, while the head and legs may stay darker."
+  },
+  {
+    "id": "G057",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 Dun horses often have primitive markings like a dorsal stripe."
+  },
+  {
+    "id": "G058",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A pony is not a baby horse; it is an equine that is usually under 14.2 hands at maturity."
+  },
+  {
+    "id": "G059",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "📏 Horse height is measured in hands, and one hand equals four inches."
+  },
+  {
+    "id": "G060",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "📏 A horse listed as 15.2 hands is 15 hands plus 2 inches tall at the withers."
+  },
+  {
+    "id": "G061",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The withers are the highest point of the shoulders and the standard place to measure height."
+  },
+  {
+    "id": "G062",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can move at several natural gaits, including walk, trot, canter, and gallop."
+  },
+  {
+    "id": "G063",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The walk is a four-beat gait."
+  },
+  {
+    "id": "G064",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The trot is usually a two-beat diagonal gait."
+  },
+  {
+    "id": "G065",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 The canter is a three-beat gait."
+  },
+  {
+    "id": "G066",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The gallop is the fastest natural gait for most horses."
+  },
+  {
+    "id": "G067",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Some breeds have extra smooth intermediate gaits in addition to walk, trot, canter, and gallop."
+  },
+  {
+    "id": "G068",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can see better in dim light than humans can, although their eyes adjust more slowly to sudden light changes."
+  },
+  {
+    "id": "G069",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🌈 Horses see some colors, but not the full range humans see."
+  },
+  {
+    "id": "G070",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "👀 A horse may raise its head to focus on distant objects."
+  },
+  {
+    "id": "G071",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "👃 The flehmen response is when a horse curls the upper lip to investigate a smell more deeply."
+  },
+  {
+    "id": "G072",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can learn from pressure and release, which is why timing matters in training."
+  },
+  {
+    "id": "G073",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often prefer clear, consistent handling over loud or confusing cues."
+  },
+  {
+    "id": "G074",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Many horses are naturally curious and investigate safe new objects after the first surprise."
+  },
+  {
+    "id": "G075",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse's mood can change with pain, fear, hunger, weather, herd changes, and training experiences."
+  },
+  {
+    "id": "G076",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses should have hooves trimmed regularly because hooves continue growing."
+  },
+  {
+    "id": "G077",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Domestic horses depend on hoof care because most do not wear their feet evenly like wild-roaming horses."
+  },
+  {
+    "id": "G078",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses use their lips to sort through hay and pick up small bits of food."
+  },
+  {
+    "id": "G079",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses cannot vomit, which is one reason digestive distress can become dangerous."
+  },
+  {
+    "id": "G080",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Colic is a general term for abdominal pain in horses, not one single disease."
+  },
+  {
+    "id": "G081",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often yawn, but a yawn does not always mean sleepiness."
+  },
+  {
+    "id": "G082",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Licking and chewing can happen during relaxation, learning, or response to taste."
+  },
+  {
+    "id": "G083",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can get sunburned, especially on pink skin and white markings."
+  },
+  {
+    "id": "G084",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Flies can bother horses badly, which is why fly masks, sprays, and clean barns matter."
+  },
+  {
+    "id": "G085",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse's mane can protect the neck from insects and weather."
+  },
+  {
+    "id": "G086",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Domestic horses may live into their 20s or 30s with good care."
+  },
+  {
+    "id": "G087",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Senior horses often need extra dental, nutrition, and veterinary attention."
+  },
+  {
+    "id": "G088",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses usually prefer routine, but good training helps them handle change calmly."
+  },
+  {
+    "id": "G089",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can become bored without turnout, social contact, or enrichment."
+  },
+  {
+    "id": "G090",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Many horses enjoy scratching posts, rolling areas, and safe toys."
+  },
+  {
+    "id": "G091",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's heart rate rises with exercise, stress, heat, pain, or excitement."
+  },
+  {
+    "id": "G092",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Healthy horses have individual normal ranges, so owners often track what is normal for their own horse."
+  },
+  {
+    "id": "G093",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's body language is easier to read when you watch the whole body, not just one signal."
+  },
+  {
+    "id": "G094",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The safest way to approach many horses is calmly from the side where they can see you."
+  },
+  {
+    "id": "G095",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Sudden movement in a blind spot can startle a horse."
+  },
+  {
+    "id": "G096",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can be trained for riding, driving, therapy, ranch work, sport, police work, and companionship."
+  },
+  {
+    "id": "G097",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses have helped humans with travel, farming, war, communication, and sport for thousands of years."
+  },
+  {
+    "id": "G098",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Wild and feral horses often travel many miles in a day while grazing and looking for water."
+  },
+  {
+    "id": "G099",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Domestic horses still have many instincts shaped by life as roaming herd animals."
+  },
+  {
+    "id": "G100",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse's personality can be bold, shy, playful, sensitive, calm, dramatic, or all of the above."
+  },
+  {
+    "id": "G101",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often prefer to eat from ground level because grazing is their natural feeding posture."
+  },
+  {
+    "id": "G102",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A slow feeder can help some horses eat hay more gradually."
+  },
+  {
+    "id": "G103",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses may paw the ground when impatient, anxious, playful, or uncomfortable."
+  },
+  {
+    "id": "G104",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse that swishes its tail repeatedly may be bothered by insects, irritation, or frustration."
+  },
+  {
+    "id": "G105",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A relaxed lower lip can make a sleepy horse look hilariously dramatic."
+  },
+  {
+    "id": "G106",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can tell the difference between familiar and unfamiliar herd members."
+  },
+  {
+    "id": "G107",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 In a herd, horses often take turns resting while others stay more alert."
+  },
+  {
+    "id": "G108",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can recognize individual horses by voice and scent."
+  },
+  {
+    "id": "G109",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The lead mare in a herd often influences where the group moves."
+  },
+  {
+    "id": "G110",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A dominant horse is not always the same thing as a good leader."
+  },
+  {
+    "id": "G111",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often use subtle signals before kicking or biting, so quiet body language matters."
+  },
+  {
+    "id": "G112",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse may stomp to shake off flies or signal irritation."
+  },
+  {
+    "id": "G113",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse that points both ears forward may be focused on something ahead."
+  },
+  {
+    "id": "G114",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse with one ear forward and one ear back may be tracking two things at once."
+  },
+  {
+    "id": "G115",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Horses can learn voice cues such as walk, trot, whoa, and back."
+  },
+  {
+    "id": "G116",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses may respond strongly to tone of voice, even when they do not know every word."
+  },
+  {
+    "id": "G117",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's first reaction to danger is often to flee, but trained horses can learn to pause and think."
+  },
+  {
+    "id": "G118",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses are individuals: two horses of the same breed can have completely different temperaments."
+  },
+  {
+    "id": "G119",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Many horses are more confident when introduced to scary objects gradually."
+  },
+  {
+    "id": "G120",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Horses often investigate with their noses first, which is why safe introductions matter."
+  },
+  {
+    "id": "G121",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can learn through repetition, consistency, and clear timing."
+  },
+  {
+    "id": "G122",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Good horse training rewards the desired answer and avoids confusing the horse."
+  },
+  {
+    "id": "G123",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's balance changes as it grows, trains, gains fitness, or loses fitness."
+  },
+  {
+    "id": "G124",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can be right- or left-sided in their movement, similar to human handedness."
+  },
+  {
+    "id": "G125",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse's stride length can change with speed, terrain, balance, and training."
+  },
+  {
+    "id": "G126",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Many horses naturally match pace with nearby horses when traveling together."
+  },
+  {
+    "id": "G127",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can be sensitive to footing, especially on slippery, rocky, or deep ground."
+  },
+  {
+    "id": "G128",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses usually prefer clean water and may drink less if the bucket tastes strange."
+  },
+  {
+    "id": "G129",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 In cold weather, horses still need plenty of water to help reduce impaction risk."
+  },
+  {
+    "id": "G130",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Horses may eat snow, but snow is not a reliable replacement for water."
+  },
+  {
+    "id": "G131",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Salt intake can encourage a horse to drink enough water."
+  },
+  {
+    "id": "G132",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can sweat heavily during work, so electrolyte balance can matter after intense exercise."
+  },
+  {
+    "id": "G133",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's coat color does not guarantee its personality."
+  },
+  {
+    "id": "G134",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Superstitions about horse colors are fun stories, but training and care matter more."
+  },
+  {
+    "id": "G135",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Many horses enjoy being scratched in favorite spots like the withers or chest."
+  },
+  {
+    "id": "G136",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses may groom people back with their lips, but teeth can accidentally pinch."
+  },
+  {
+    "id": "G137",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse blanket should fit properly to avoid rubs and pressure points."
+  },
+  {
+    "id": "G138",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Not every horse needs a blanket; coat, shelter, health, and climate all matter."
+  },
+  {
+    "id": "G139",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can get cold, but they are also very good at growing insulating winter coats."
+  },
+  {
+    "id": "G140",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Mud can protect skin in some cases, but trapped moisture can also contribute to skin problems."
+  },
+  {
+    "id": "G141",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A shiny coat often reflects grooming, nutrition, health, and season."
+  },
+  {
+    "id": "G142",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses may prefer certain friends and stand close to them in the pasture."
+  },
+  {
+    "id": "G143",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's play can include running, bucking, rearing, and gentle sparring."
+  },
+  {
+    "id": "G144",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Young horses learn herd manners from older horses."
+  },
+  {
+    "id": "G145",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse can spook at something familiar if it appears in a new place."
+  },
+  {
+    "id": "G146",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often notice tiny environmental changes that humans miss."
+  },
+  {
+    "id": "G147",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Many horses are calmer when their handler breathes, moves, and cues consistently."
+  },
+  {
+    "id": "G148",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's trust is built through many small, predictable experiences."
+  },
+  {
+    "id": "G149",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses do not plot revenge, but they do remember patterns that felt unsafe or confusing."
+  },
+  {
+    "id": "G150",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 The best horse fact is that every horse has its own opinions, usually many of them."
+  }
+]

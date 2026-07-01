@@ -1,0 +1,527 @@
+[
+  {
+    "id": "H001",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horses were domesticated thousands of years ago and changed human travel, farming, and warfare."
+  },
+  {
+    "id": "H002",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Early domestic horses helped people move farther and faster than walking allowed."
+  },
+  {
+    "id": "H003",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Horse-drawn vehicles transformed trade and communication long before engines existed."
+  },
+  {
+    "id": "H004",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Chariots were important in many ancient cultures for war, ceremony, and sport."
+  },
+  {
+    "id": "H005",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Cavalry changed battlefield tactics for centuries."
+  },
+  {
+    "id": "H006",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Mongolian horse culture is famous for endurance, mobility, and horsemanship."
+  },
+  {
+    "id": "H007",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Mongol armies relied on hardy steppe horses and skilled mounted archery."
+  },
+  {
+    "id": "H008",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The ancient Scythians were known as expert horse people of the Eurasian steppe."
+  },
+  {
+    "id": "H009",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Horses appear in ancient Greek, Roman, Norse, Celtic, and many other mythologies."
+  },
+  {
+    "id": "H010",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "legendary",
+    "text": "🔴 Pegasus is one of the most famous horses in Greek mythology."
+  },
+  {
+    "id": "H011",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "legendary",
+    "text": "🔴 Sleipnir is Odin's eight-legged horse in Norse mythology."
+  },
+  {
+    "id": "H012",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The Trojan Horse was not a real horse but became one of literature's most famous horse symbols."
+  },
+  {
+    "id": "H013",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Medieval knights often needed several horses for travel, battle, and baggage."
+  },
+  {
+    "id": "H014",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 A destrier was a prized medieval warhorse type, not a modern breed."
+  },
+  {
+    "id": "H015",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 A palfrey was a smoother-riding medieval saddle horse."
+  },
+  {
+    "id": "H016",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 A rouncey was a general-purpose medieval riding horse."
+  },
+  {
+    "id": "H017",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Jousting required specialized training for both horse and rider."
+  },
+  {
+    "id": "H018",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Horses were essential to medieval messengers and couriers."
+  },
+  {
+    "id": "H019",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Pack horses carried goods through terrain where carts could not travel."
+  },
+  {
+    "id": "H020",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 Before railroads, stagecoach horses helped connect towns and cities."
+  },
+  {
+    "id": "H021",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Pony Express riders changed horses frequently to move mail quickly across long distances."
+  },
+  {
+    "id": "H022",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Pony Express lasted only about 18 months but became an American legend."
+  },
+  {
+    "id": "H023",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horses pulled fire engines before motor vehicles became common."
+  },
+  {
+    "id": "H024",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Police horses are still used in some cities for visibility, crowd work, and patrols."
+  },
+  {
+    "id": "H025",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Mounted search and rescue teams can cover terrain vehicles cannot reach easily."
+  },
+  {
+    "id": "H026",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horses were central to ranch work in the American West."
+  },
+  {
+    "id": "H027",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Cowboys depended on horses for herding cattle across large distances."
+  },
+  {
+    "id": "H028",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Vaquero traditions strongly influenced western riding in North America."
+  },
+  {
+    "id": "H029",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The lariat and saddle traditions of the West have deep Spanish and Mexican roots."
+  },
+  {
+    "id": "H030",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 Native American horse cultures developed rapidly after horses returned to the Americas."
+  },
+  {
+    "id": "H031",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Comanche became famous for skilled mounted warfare and horsemanship."
+  },
+  {
+    "id": "H032",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Mustangs descend from escaped and released domestic horses."
+  },
+  {
+    "id": "H033",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Wild Horse and Burro herds in the U.S. are managed on public lands."
+  },
+  {
+    "id": "H034",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Iceland passed strict rules against importing horses to protect the island's herds."
+  },
+  {
+    "id": "H035",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Icelandic horses that leave Iceland generally cannot return, helping protect herd health."
+  },
+  {
+    "id": "H036",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The Icelandic horse has been isolated for centuries, which helped preserve its traits."
+  },
+  {
+    "id": "H037",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Arabian horses influenced many later breeds through endurance, refinement, and breeding value."
+  },
+  {
+    "id": "H038",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Thoroughbreds trace to foundation stallions crossed with British mares."
+  },
+  {
+    "id": "H039",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Standardbreds developed largely for harness racing."
+  },
+  {
+    "id": "H040",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 Quarter Horses developed from colonial sprinting, ranch work, and stock-horse traditions."
+  },
+  {
+    "id": "H041",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Draft horses powered farms before tractors became common."
+  },
+  {
+    "id": "H042",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Clydesdales, Shires, Percherons, and Belgians all became important heavy-work horses."
+  },
+  {
+    "id": "H043",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Canals, mines, farms, and city delivery systems once depended heavily on working horses."
+  },
+  {
+    "id": "H044",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horse manure was a major urban issue before cars replaced many city horses."
+  },
+  {
+    "id": "H045",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The shift from horse transport to cars changed cities dramatically."
+  },
+  {
+    "id": "H046",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 World War I used millions of horses and mules for transport, cavalry, and artillery support."
+  },
+  {
+    "id": "H047",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Many war horses faced harsh conditions, mud, noise, and exhaustion."
+  },
+  {
+    "id": "H048",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The Animals in War Memorial in London honors animals used in military service."
+  },
+  {
+    "id": "H049",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Sergeant Reckless became famous for carrying ammunition during the Korean War."
+  },
+  {
+    "id": "H050",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 Cavalry traditions still survive in ceremonial units around the world."
+  },
+  {
+    "id": "H051",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The Spanish Riding School is famous for classical dressage and Lipizzaner horses."
+  },
+  {
+    "id": "H052",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Classical dressage developed from training systems that prized balance, collection, and obedience."
+  },
+  {
+    "id": "H053",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Olympic equestrian sports are dressage, eventing, and show jumping."
+  },
+  {
+    "id": "H054",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Equestrian sport is one of the few Olympic areas where men and women compete directly against each other."
+  },
+  {
+    "id": "H055",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horse racing has ancient roots but modern racing rules vary by country."
+  },
+  {
+    "id": "H056",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Kentucky Derby began in 1875."
+  },
+  {
+    "id": "H057",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The Belmont Stakes began in 1867."
+  },
+  {
+    "id": "H058",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Preakness Stakes began in 1873."
+  },
+  {
+    "id": "H059",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Grand National began in the 19th century and became one of the world's famous steeplechases."
+  },
+  {
+    "id": "H060",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 The Melbourne Cup is known as the race that stops a nation in Australia."
+  },
+  {
+    "id": "H061",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Prix de l'Arc de Triomphe is a major European championship race."
+  },
+  {
+    "id": "H062",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Breeders' Cup began in 1984."
+  },
+  {
+    "id": "H063",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Horse shows became popular ways to compare breeding, training, and performance."
+  },
+  {
+    "id": "H064",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Rodeo grew from practical ranch skills turned into competition."
+  },
+  {
+    "id": "H065",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Barrel racing tests speed, agility, and tight turns around a cloverleaf pattern."
+  },
+  {
+    "id": "H066",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Cutting developed from separating cattle from a herd."
+  },
+  {
+    "id": "H067",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Reining patterns showcase controlled spins, sliding stops, circles, and lead changes."
+  },
+  {
+    "id": "H068",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Driving competitions preserve and modernize horse-and-carriage skills."
+  },
+  {
+    "id": "H069",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Fox hunting traditions influenced many sport-horse types and riding styles."
+  },
+  {
+    "id": "H070",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 Side-saddle riding allowed women in restrictive historical clothing to ride according to social rules of the time."
+  },
+  {
+    "id": "H071",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Modern riders use side-saddle mainly for tradition, showing, and historical interest."
+  },
+  {
+    "id": "H072",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Horse brasses were decorative ornaments used on harnesses, especially in Britain."
+  },
+  {
+    "id": "H073",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horseshoes have been used for centuries to protect working horses' hooves."
+  },
+  {
+    "id": "H074",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Farriery became a highly skilled trade because hoof care is essential to working horses."
+  },
+  {
+    "id": "H075",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The word cavalry comes from roots connected to horsemen and horses."
+  }
+]

@@ -1,0 +1,4902 @@
+[
+  {
+    "id": "G001",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can sleep both standing up and lying down."
+  },
+  {
+    "id": "G002",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse uses a stay apparatus in its legs to rest while standing."
+  },
+  {
+    "id": "G003",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "👀 Horses have a very wide field of vision, roughly 350 degrees."
+  },
+  {
+    "id": "G004",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "👁️ Horses have blind spots directly in front of the nose and directly behind the body."
+  },
+  {
+    "id": "G005",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "👂 A horse can move each ear independently to track different sounds."
+  },
+  {
+    "id": "G006",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "👃 Horses rely heavily on smell to investigate food, people, and other horses."
+  },
+  {
+    "id": "G007",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses communicate with body language as much as with sound."
+  },
+  {
+    "id": "G008",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A relaxed horse often has soft eyes, loose lips, and a lowered head."
+  },
+  {
+    "id": "G009",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A pinned-ear expression usually means a horse is annoyed, worried, or warning others away."
+  },
+  {
+    "id": "G010",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Horses are prey animals, so quick reactions are part of their survival toolkit."
+  },
+  {
+    "id": "G011",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐎 Foals can usually stand within about an hour after birth."
+  },
+  {
+    "id": "G012",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🍼 Foals begin nursing soon after standing, which helps them get important early milk called colostrum."
+  },
+  {
+    "id": "G013",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A baby horse of either sex is called a foal."
+  },
+  {
+    "id": "G014",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "👶 A young female horse is called a filly."
+  },
+  {
+    "id": "G015",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "👶 A young male horse is called a colt."
+  },
+  {
+    "id": "G016",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 An adult female horse is called a mare."
+  },
+  {
+    "id": "G017",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 An adult male horse that has not been gelded is called a stallion."
+  },
+  {
+    "id": "G018",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A castrated male horse is called a gelding."
+  },
+  {
+    "id": "G019",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses are herd animals and often feel safer with companions."
+  },
+  {
+    "id": "G020",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Mutual grooming helps horses bond and scratch hard-to-reach places."
+  },
+  {
+    "id": "G021",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can form strong social bonds with other horses, donkeys, ponies, and even humans."
+  },
+  {
+    "id": "G022",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's tail helps swat flies and can also signal mood."
+  },
+  {
+    "id": "G023",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses use their whiskers to sense objects close to the muzzle."
+  },
+  {
+    "id": "G024",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The soft part of a horse's nose is very sensitive."
+  },
+  {
+    "id": "G025",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Horses cannot breathe through their mouths; they are obligate nasal breathers."
+  },
+  {
+    "id": "G026",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "💧 Horses need regular access to clean water to stay healthy."
+  },
+  {
+    "id": "G027",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "💧 Many adult horses drink about 5 to 15 gallons of water per day, depending on weather, work, and diet."
+  },
+  {
+    "id": "G028",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🌾 Horses are grazing animals built to eat small amounts for many hours."
+  },
+  {
+    "id": "G029",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🌿 Grass and hay are the foundation of most healthy horse diets."
+  },
+  {
+    "id": "G030",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🍎 Apples and carrots are treats, not the main meal."
+  },
+  {
+    "id": "G031",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🧂 Many horses are offered salt so they can replace minerals lost through sweat."
+  },
+  {
+    "id": "G032",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses sweat to cool themselves, unlike dogs that rely heavily on panting."
+  },
+  {
+    "id": "G033",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "💤 Horses need REM sleep lying down, even though they can doze while standing."
+  },
+  {
+    "id": "G034",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "😴 Horses often sleep in short naps instead of one long sleep block."
+  },
+  {
+    "id": "G035",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse rolling in dirt can be grooming, stretching, or just enjoying itself."
+  },
+  {
+    "id": "G036",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's coat can grow thicker in winter and shed out in spring."
+  },
+  {
+    "id": "G037",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🌞 Day length is one of the triggers that affects seasonal coat changes."
+  },
+  {
+    "id": "G038",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can recognize familiar people by sight, smell, sound, and routine."
+  },
+  {
+    "id": "G039",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Many horses learn daily schedules quickly, especially feeding time."
+  },
+  {
+    "id": "G040",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🧠 Horses have strong associative learning, which means they connect actions with outcomes."
+  },
+  {
+    "id": "G041",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🧠 Horses can remember training cues for long periods when they are taught consistently."
+  },
+  {
+    "id": "G042",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often notice tiny changes in posture, tension, and voice."
+  },
+  {
+    "id": "G043",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A snort can signal alertness, curiosity, or excitement depending on context."
+  },
+  {
+    "id": "G044",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A nicker is often a friendly, low sound horses use toward familiar horses or people."
+  },
+  {
+    "id": "G045",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A whinny can help a horse call to another horse at a distance."
+  },
+  {
+    "id": "G046",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's facial markings are useful for identification."
+  },
+  {
+    "id": "G047",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Common face markings include stars, stripes, blazes, snips, and bald faces."
+  },
+  {
+    "id": "G048",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Common leg markings include socks, stockings, coronets, and pastern markings."
+  },
+  {
+    "id": "G049",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 Horse coat colors include bay, chestnut, black, gray, palomino, buckskin, roan, and dun."
+  },
+  {
+    "id": "G050",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🎨 Gray horses are usually born darker and lighten as they age."
+  },
+  {
+    "id": "G051",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 A bay horse has a brown body with black points on the mane, tail, legs, and ear edges."
+  },
+  {
+    "id": "G052",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 A chestnut horse has a reddish coat and a mane and tail that are not black."
+  },
+  {
+    "id": "G053",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 A black horse has a black coat, mane, and tail, although sun can fade the coat."
+  },
+  {
+    "id": "G054",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 Palomino describes a golden coat with a white or light mane and tail."
+  },
+  {
+    "id": "G055",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🎨 Buckskin horses usually have tan or gold bodies with black points."
+  },
+  {
+    "id": "G056",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 Roan horses have white hairs mixed through the body coat, while the head and legs may stay darker."
+  },
+  {
+    "id": "G057",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🎨 Dun horses often have primitive markings like a dorsal stripe."
+  },
+  {
+    "id": "G058",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A pony is not a baby horse; it is an equine that is usually under 14.2 hands at maturity."
+  },
+  {
+    "id": "G059",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "📏 Horse height is measured in hands, and one hand equals four inches."
+  },
+  {
+    "id": "G060",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "📏 A horse listed as 15.2 hands is 15 hands plus 2 inches tall at the withers."
+  },
+  {
+    "id": "G061",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The withers are the highest point of the shoulders and the standard place to measure height."
+  },
+  {
+    "id": "G062",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can move at several natural gaits, including walk, trot, canter, and gallop."
+  },
+  {
+    "id": "G063",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The walk is a four-beat gait."
+  },
+  {
+    "id": "G064",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The trot is usually a two-beat diagonal gait."
+  },
+  {
+    "id": "G065",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 The canter is a three-beat gait."
+  },
+  {
+    "id": "G066",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The gallop is the fastest natural gait for most horses."
+  },
+  {
+    "id": "G067",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Some breeds have extra smooth intermediate gaits in addition to walk, trot, canter, and gallop."
+  },
+  {
+    "id": "G068",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can see better in dim light than humans can, although their eyes adjust more slowly to sudden light changes."
+  },
+  {
+    "id": "G069",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🌈 Horses see some colors, but not the full range humans see."
+  },
+  {
+    "id": "G070",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "👀 A horse may raise its head to focus on distant objects."
+  },
+  {
+    "id": "G071",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "👃 The flehmen response is when a horse curls the upper lip to investigate a smell more deeply."
+  },
+  {
+    "id": "G072",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can learn from pressure and release, which is why timing matters in training."
+  },
+  {
+    "id": "G073",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often prefer clear, consistent handling over loud or confusing cues."
+  },
+  {
+    "id": "G074",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Many horses are naturally curious and investigate safe new objects after the first surprise."
+  },
+  {
+    "id": "G075",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse's mood can change with pain, fear, hunger, weather, herd changes, and training experiences."
+  },
+  {
+    "id": "G076",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses should have hooves trimmed regularly because hooves continue growing."
+  },
+  {
+    "id": "G077",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Domestic horses depend on hoof care because most do not wear their feet evenly like wild-roaming horses."
+  },
+  {
+    "id": "G078",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses use their lips to sort through hay and pick up small bits of food."
+  },
+  {
+    "id": "G079",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses cannot vomit, which is one reason digestive distress can become dangerous."
+  },
+  {
+    "id": "G080",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Colic is a general term for abdominal pain in horses, not one single disease."
+  },
+  {
+    "id": "G081",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often yawn, but a yawn does not always mean sleepiness."
+  },
+  {
+    "id": "G082",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Licking and chewing can happen during relaxation, learning, or response to taste."
+  },
+  {
+    "id": "G083",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can get sunburned, especially on pink skin and white markings."
+  },
+  {
+    "id": "G084",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Flies can bother horses badly, which is why fly masks, sprays, and clean barns matter."
+  },
+  {
+    "id": "G085",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse's mane can protect the neck from insects and weather."
+  },
+  {
+    "id": "G086",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Domestic horses may live into their 20s or 30s with good care."
+  },
+  {
+    "id": "G087",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Senior horses often need extra dental, nutrition, and veterinary attention."
+  },
+  {
+    "id": "G088",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses usually prefer routine, but good training helps them handle change calmly."
+  },
+  {
+    "id": "G089",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can become bored without turnout, social contact, or enrichment."
+  },
+  {
+    "id": "G090",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Many horses enjoy scratching posts, rolling areas, and safe toys."
+  },
+  {
+    "id": "G091",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's heart rate rises with exercise, stress, heat, pain, or excitement."
+  },
+  {
+    "id": "G092",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Healthy horses have individual normal ranges, so owners often track what is normal for their own horse."
+  },
+  {
+    "id": "G093",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's body language is easier to read when you watch the whole body, not just one signal."
+  },
+  {
+    "id": "G094",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The safest way to approach many horses is calmly from the side where they can see you."
+  },
+  {
+    "id": "G095",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Sudden movement in a blind spot can startle a horse."
+  },
+  {
+    "id": "G096",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can be trained for riding, driving, therapy, ranch work, sport, police work, and companionship."
+  },
+  {
+    "id": "G097",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses have helped humans with travel, farming, war, communication, and sport for thousands of years."
+  },
+  {
+    "id": "G098",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Wild and feral horses often travel many miles in a day while grazing and looking for water."
+  },
+  {
+    "id": "G099",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Domestic horses still have many instincts shaped by life as roaming herd animals."
+  },
+  {
+    "id": "G100",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse's personality can be bold, shy, playful, sensitive, calm, dramatic, or all of the above."
+  },
+  {
+    "id": "G101",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often prefer to eat from ground level because grazing is their natural feeding posture."
+  },
+  {
+    "id": "G102",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A slow feeder can help some horses eat hay more gradually."
+  },
+  {
+    "id": "G103",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses may paw the ground when impatient, anxious, playful, or uncomfortable."
+  },
+  {
+    "id": "G104",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse that swishes its tail repeatedly may be bothered by insects, irritation, or frustration."
+  },
+  {
+    "id": "G105",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A relaxed lower lip can make a sleepy horse look hilariously dramatic."
+  },
+  {
+    "id": "G106",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can tell the difference between familiar and unfamiliar herd members."
+  },
+  {
+    "id": "G107",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 In a herd, horses often take turns resting while others stay more alert."
+  },
+  {
+    "id": "G108",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can recognize individual horses by voice and scent."
+  },
+  {
+    "id": "G109",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 The lead mare in a herd often influences where the group moves."
+  },
+  {
+    "id": "G110",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A dominant horse is not always the same thing as a good leader."
+  },
+  {
+    "id": "G111",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often use subtle signals before kicking or biting, so quiet body language matters."
+  },
+  {
+    "id": "G112",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse may stomp to shake off flies or signal irritation."
+  },
+  {
+    "id": "G113",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse that points both ears forward may be focused on something ahead."
+  },
+  {
+    "id": "G114",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse with one ear forward and one ear back may be tracking two things at once."
+  },
+  {
+    "id": "G115",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Horses can learn voice cues such as walk, trot, whoa, and back."
+  },
+  {
+    "id": "G116",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses may respond strongly to tone of voice, even when they do not know every word."
+  },
+  {
+    "id": "G117",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's first reaction to danger is often to flee, but trained horses can learn to pause and think."
+  },
+  {
+    "id": "G118",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses are individuals: two horses of the same breed can have completely different temperaments."
+  },
+  {
+    "id": "G119",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Many horses are more confident when introduced to scary objects gradually."
+  },
+  {
+    "id": "G120",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Horses often investigate with their noses first, which is why safe introductions matter."
+  },
+  {
+    "id": "G121",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can learn through repetition, consistency, and clear timing."
+  },
+  {
+    "id": "G122",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Good horse training rewards the desired answer and avoids confusing the horse."
+  },
+  {
+    "id": "G123",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's balance changes as it grows, trains, gains fitness, or loses fitness."
+  },
+  {
+    "id": "G124",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can be right- or left-sided in their movement, similar to human handedness."
+  },
+  {
+    "id": "G125",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse's stride length can change with speed, terrain, balance, and training."
+  },
+  {
+    "id": "G126",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Many horses naturally match pace with nearby horses when traveling together."
+  },
+  {
+    "id": "G127",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can be sensitive to footing, especially on slippery, rocky, or deep ground."
+  },
+  {
+    "id": "G128",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses usually prefer clean water and may drink less if the bucket tastes strange."
+  },
+  {
+    "id": "G129",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 In cold weather, horses still need plenty of water to help reduce impaction risk."
+  },
+  {
+    "id": "G130",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Horses may eat snow, but snow is not a reliable replacement for water."
+  },
+  {
+    "id": "G131",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Salt intake can encourage a horse to drink enough water."
+  },
+  {
+    "id": "G132",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can sweat heavily during work, so electrolyte balance can matter after intense exercise."
+  },
+  {
+    "id": "G133",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's coat color does not guarantee its personality."
+  },
+  {
+    "id": "G134",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Superstitions about horse colors are fun stories, but training and care matter more."
+  },
+  {
+    "id": "G135",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Many horses enjoy being scratched in favorite spots like the withers or chest."
+  },
+  {
+    "id": "G136",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses may groom people back with their lips, but teeth can accidentally pinch."
+  },
+  {
+    "id": "G137",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse blanket should fit properly to avoid rubs and pressure points."
+  },
+  {
+    "id": "G138",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Not every horse needs a blanket; coat, shelter, health, and climate all matter."
+  },
+  {
+    "id": "G139",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses can get cold, but they are also very good at growing insulating winter coats."
+  },
+  {
+    "id": "G140",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 Mud can protect skin in some cases, but trapped moisture can also contribute to skin problems."
+  },
+  {
+    "id": "G141",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A shiny coat often reflects grooming, nutrition, health, and season."
+  },
+  {
+    "id": "G142",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses may prefer certain friends and stand close to them in the pasture."
+  },
+  {
+    "id": "G143",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's play can include running, bucking, rearing, and gentle sparring."
+  },
+  {
+    "id": "G144",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Young horses learn herd manners from older horses."
+  },
+  {
+    "id": "G145",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 A horse can spook at something familiar if it appears in a new place."
+  },
+  {
+    "id": "G146",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses often notice tiny environmental changes that humans miss."
+  },
+  {
+    "id": "G147",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Many horses are calmer when their handler breathes, moves, and cues consistently."
+  },
+  {
+    "id": "G148",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 A horse's trust is built through many small, predictable experiences."
+  },
+  {
+    "id": "G149",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "common",
+    "text": "🐴 Horses do not plot revenge, but they do remember patterns that felt unsafe or confusing."
+  },
+  {
+    "id": "G150",
+    "category": "general",
+    "categoryLabel": "General Horse Facts",
+    "rarity": "uncommon",
+    "text": "🐴 The best horse fact is that every horse has its own opinions, usually many of them."
+  },
+  {
+    "id": "B001",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Arabian is one of the oldest modern horse breeds and is famous for endurance and a refined head shape."
+  },
+  {
+    "id": "B002",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Arabians show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B003",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The American Quarter Horse is named for its speed over short quarter-mile races."
+  },
+  {
+    "id": "B004",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 American Quarter Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B005",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Thoroughbred is the main breed used in flat racing around the world."
+  },
+  {
+    "id": "B006",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Thoroughbreds show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B007",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Friesian is known for a black coat, thick mane, feathered legs, and dramatic movement."
+  },
+  {
+    "id": "B008",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Friesians show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B009",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Clydesdale is a Scottish draft breed famous for size, feathering, and powerful pulling ability."
+  },
+  {
+    "id": "B010",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Clydesdales show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B011",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Shire is one of the tallest horse breeds in the world."
+  },
+  {
+    "id": "B012",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Shires show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B013",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Percheron is a French draft breed known for strength and surprising elegance."
+  },
+  {
+    "id": "B014",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Percherons show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B015",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Belgian Draft is one of the strongest and heaviest draft breeds."
+  },
+  {
+    "id": "B016",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Belgian Drafts show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B017",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Icelandic Horse is famous for the smooth tölt gait."
+  },
+  {
+    "id": "B018",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Icelandic Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B019",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Norwegian Fjord has a distinctive upright mane often trimmed to show the dark center stripe."
+  },
+  {
+    "id": "B020",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Norwegian Fjords show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B021",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Haflinger is a small chestnut mountain horse with a flaxen mane and tail."
+  },
+  {
+    "id": "B022",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Haflingers show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B023",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Gypsy Vanner is known for heavy feathering, colorful coats, and a compact build."
+  },
+  {
+    "id": "B024",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Gypsy Vanners show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B025",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Mustang descends from horses brought to the Americas by Europeans."
+  },
+  {
+    "id": "B026",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Mustangs show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B027",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Akhal-Teke is known for stamina and a metallic-looking coat sheen in some individuals."
+  },
+  {
+    "id": "B028",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Akhal-Tekes show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B029",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Andalusian is a Spanish breed known for collection, presence, and classical riding."
+  },
+  {
+    "id": "B030",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Andalusians show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B031",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Lusitano is a Portuguese breed often used in dressage, working equitation, and bullfighting traditions."
+  },
+  {
+    "id": "B032",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Lusitanos show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B033",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Morgan is an American breed known for versatility and a strong, compact build."
+  },
+  {
+    "id": "B034",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Morgans show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B035",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Appaloosa is famous for spotted coat patterns and striped hooves in many individuals."
+  },
+  {
+    "id": "B036",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Appaloosas show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B037",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The American Paint Horse combines stock-horse type with pinto coat patterns."
+  },
+  {
+    "id": "B038",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 American Paint Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B039",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Tennessee Walking Horse is known for a smooth running walk."
+  },
+  {
+    "id": "B040",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Tennessee Walking Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B041",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Paso Fino is known for a naturally smooth, quick four-beat gait."
+  },
+  {
+    "id": "B042",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Paso Finos show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B043",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Connemara Pony is an Irish pony breed prized for athleticism and hardiness."
+  },
+  {
+    "id": "B044",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Connemara Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B045",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Welsh Pony has several sections and is popular in riding, driving, and children’s mounts."
+  },
+  {
+    "id": "B046",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Welsh Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B047",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Shetland Pony is small but extremely strong for its size."
+  },
+  {
+    "id": "B048",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Shetland Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B049",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Miniature Horse is bred for small size while keeping horse-like proportions."
+  },
+  {
+    "id": "B050",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Miniature Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B051",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Marwari is an Indian breed known for inward-curving ears."
+  },
+  {
+    "id": "B052",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Marwaris show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B053",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Knabstrupper is a Danish spotted breed often used for riding and sport."
+  },
+  {
+    "id": "B054",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Knabstruppers show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B055",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Cleveland Bay is a historic British breed with bay coloring and strong carriage-horse roots."
+  },
+  {
+    "id": "B056",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Cleveland Bays show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B057",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Standardbred is best known for harness racing at the trot or pace."
+  },
+  {
+    "id": "B058",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Standardbreds show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B059",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Rocky Mountain Horse is a gaited American breed often known for smooth riding."
+  },
+  {
+    "id": "B060",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Rocky Mountain Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B061",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Missouri Fox Trotter is named for its comfortable fox trot gait."
+  },
+  {
+    "id": "B062",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Missouri Fox Trotters show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B063",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Lipizzaner is associated with classical dressage and the Spanish Riding School."
+  },
+  {
+    "id": "B064",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Lipizzaners show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B065",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Oldenburg is a warmblood breed popular in dressage and jumping."
+  },
+  {
+    "id": "B066",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Oldenburgs show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B067",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Hanoverian is a German warmblood known for success in Olympic sport."
+  },
+  {
+    "id": "B068",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Hanoverians show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B069",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Dutch Warmblood is a sport horse breed known for dressage, jumping, and eventing."
+  },
+  {
+    "id": "B070",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Dutch Warmbloods show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B071",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Selle Français is a French sport horse often seen in show jumping."
+  },
+  {
+    "id": "B072",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Selle Françaiss show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B073",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Trakehner is a light warmblood breed with a strong sport-horse tradition."
+  },
+  {
+    "id": "B074",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Trakehners show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B075",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Irish Draught is a sturdy Irish breed used in riding, hunting, and crossing for sport horses."
+  },
+  {
+    "id": "B076",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Irish Draughts show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B077",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Irish Sport Horse is especially well known in eventing."
+  },
+  {
+    "id": "B078",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Irish Sport Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B079",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The New Forest Pony is a British native pony breed from southern England."
+  },
+  {
+    "id": "B080",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 New Forest Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B081",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Dartmoor Pony is a hardy British pony from Dartmoor."
+  },
+  {
+    "id": "B082",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Dartmoor Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B083",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Exmoor Pony is one of Britain’s ancient native pony breeds."
+  },
+  {
+    "id": "B084",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Exmoor Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B085",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Fell Pony is a northern English pony breed historically used as a pack and riding pony."
+  },
+  {
+    "id": "B086",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Fell Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B087",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Dales Pony is a strong British pony breed known for stamina and substance."
+  },
+  {
+    "id": "B088",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Dales Ponys show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B089",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Hackney Horse is known for flashy, high-stepping harness movement."
+  },
+  {
+    "id": "B090",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Hackney Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B091",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Saddlebred is an American breed famous for show-ring presence and high action."
+  },
+  {
+    "id": "B092",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Saddlebreds show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B093",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The National Show Horse combines Arabian and Saddlebred influence."
+  },
+  {
+    "id": "B094",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 National Show Horses show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B095",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Mangalarga Marchador is a Brazilian gaited breed known for comfortable riding."
+  },
+  {
+    "id": "B096",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 Mangalarga Marchadors show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B097",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 The Criollo is a hardy South American breed known for endurance."
+  },
+  {
+    "id": "B098",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Criollos show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "B099",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "rare",
+    "text": "🐎 The Falabella is one of the smallest miniature horse breeds."
+  },
+  {
+    "id": "B100",
+    "category": "breeds",
+    "categoryLabel": "Horse Breed Facts",
+    "rarity": "uncommon",
+    "text": "🐎 Falabellas show how different horse breeds can be shaped by geography, jobs, and selective breeding."
+  },
+  {
+    "id": "FH001",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Secretariat won the 1973 U.S. Triple Crown and still holds record times in all three Triple Crown races."
+  },
+  {
+    "id": "FH002",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Man o' War won 20 of 21 races and is often ranked among the greatest American racehorses."
+  },
+  {
+    "id": "FH003",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Seabiscuit became a Depression-era racing hero and famous underdog story."
+  },
+  {
+    "id": "FH004",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Citation won the 1948 U.S. Triple Crown and became the first Thoroughbred to earn one million dollars."
+  },
+  {
+    "id": "FH005",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ War Admiral won the 1937 U.S. Triple Crown and later met Seabiscuit in a famous match race."
+  },
+  {
+    "id": "FH006",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Ruffian was an undefeated champion filly before her tragic final match race."
+  },
+  {
+    "id": "FH007",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Zenyatta won 19 of 20 starts and became famous for her late-running style."
+  },
+  {
+    "id": "FH008",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Winx won 33 consecutive races in Australia, including 25 Group 1 victories."
+  },
+  {
+    "id": "FH009",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Frankel retired undefeated after 14 wins and is considered one of the greatest modern racehorses."
+  },
+  {
+    "id": "FH010",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Black Caviar retired undefeated after 25 wins in Australia."
+  },
+  {
+    "id": "FH011",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Phar Lap became an Australian and New Zealand racing legend during the Great Depression."
+  },
+  {
+    "id": "FH012",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ American Pharoah won the 2015 U.S. Triple Crown and then the Breeders' Cup Classic."
+  },
+  {
+    "id": "FH013",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Justify won the 2018 U.S. Triple Crown while undefeated."
+  },
+  {
+    "id": "FH014",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Seattle Slew won the 1977 U.S. Triple Crown while undefeated at the time."
+  },
+  {
+    "id": "FH015",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Affirmed won the 1978 U.S. Triple Crown after memorable duels with Alydar."
+  },
+  {
+    "id": "FH016",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Alydar finished second to Affirmed in all three 1978 Triple Crown races."
+  },
+  {
+    "id": "FH017",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Kelso was named U.S. Horse of the Year five times."
+  },
+  {
+    "id": "FH018",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Native Dancer lost only once and became an influential sire."
+  },
+  {
+    "id": "FH019",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Northern Dancer won the 1964 Kentucky Derby and became one of the most influential sires in Thoroughbred history."
+  },
+  {
+    "id": "FH020",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Count Fleet won the 1943 U.S. Triple Crown."
+  },
+  {
+    "id": "FH021",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Whirlaway won the 1941 U.S. Triple Crown."
+  },
+  {
+    "id": "FH022",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Assault won the 1946 U.S. Triple Crown and was nicknamed the Club-Footed Comet."
+  },
+  {
+    "id": "FH023",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Sir Barton became the first U.S. Triple Crown winner in 1919."
+  },
+  {
+    "id": "FH024",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Gallant Fox won the 1930 U.S. Triple Crown."
+  },
+  {
+    "id": "FH025",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Omaha won the 1935 U.S. Triple Crown and was sired by Triple Crown winner Gallant Fox."
+  },
+  {
+    "id": "FH026",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Kincsem was a Hungarian mare who retired undefeated after 54 races."
+  },
+  {
+    "id": "FH027",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Red Rum won the Grand National three times."
+  },
+  {
+    "id": "FH028",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Desert Orchid was a beloved gray steeplechaser in Britain."
+  },
+  {
+    "id": "FH029",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Arkle is remembered as one of the greatest steeplechasers."
+  },
+  {
+    "id": "FH030",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Makybe Diva won the Melbourne Cup three years in a row."
+  },
+  {
+    "id": "FH031",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Rachel Alexandra won the 2009 Preakness Stakes and was Horse of the Year."
+  },
+  {
+    "id": "FH032",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Miesque won back-to-back Breeders' Cup Mile races."
+  },
+  {
+    "id": "FH033",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Goldikova won the Breeders' Cup Mile three times."
+  },
+  {
+    "id": "FH034",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Cigar won 16 consecutive races in the 1990s."
+  },
+  {
+    "id": "FH035",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ John Henry was a tough gelding who became a fan favorite and multiple Horse of the Year."
+  },
+  {
+    "id": "FH036",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Funny Cide became a popular New York-bred gelding after winning the 2003 Kentucky Derby and Preakness."
+  },
+  {
+    "id": "FH037",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ California Chrome won the 2014 Kentucky Derby and Preakness and became a fan favorite."
+  },
+  {
+    "id": "FH038",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Barbaro won the 2006 Kentucky Derby before suffering a tragic injury in the Preakness."
+  },
+  {
+    "id": "FH039",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Smarty Jones won the 2004 Kentucky Derby and Preakness before finishing second in the Belmont."
+  },
+  {
+    "id": "FH040",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Tiznow is the only horse to win the Breeders' Cup Classic twice."
+  },
+  {
+    "id": "FH041",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Snowman was a former plow horse who became a champion show jumper."
+  },
+  {
+    "id": "FH042",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Halla won Olympic show jumping gold medals with Hans Günter Winkler."
+  },
+  {
+    "id": "FH043",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Valegro became one of the most famous dressage horses with rider Charlotte Dujardin."
+  },
+  {
+    "id": "FH044",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Totilas became a dressage superstar known for expressive movement."
+  },
+  {
+    "id": "FH045",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Bucephalus was the legendary horse of Alexander the Great."
+  },
+  {
+    "id": "FH046",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Marengo was one of Napoleon Bonaparte's famous horses."
+  },
+  {
+    "id": "FH047",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Copenhagen carried the Duke of Wellington at Waterloo."
+  },
+  {
+    "id": "FH048",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Comanche survived the Battle of the Little Bighorn and became a famous U.S. cavalry horse."
+  },
+  {
+    "id": "FH049",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Sergeant Reckless was a decorated Korean War mare who carried ammunition to Marines."
+  },
+  {
+    "id": "FH050",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Trigger was Roy Rogers' famous palomino movie horse."
+  },
+  {
+    "id": "FH051",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Silver was the Lone Ranger's famous horse."
+  },
+  {
+    "id": "FH052",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Mister Ed was the talking horse star of the classic TV sitcom."
+  },
+  {
+    "id": "FH053",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Bamboo Harvester was the main horse who played Mister Ed."
+  },
+  {
+    "id": "FH054",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Cass Ole played The Black in the 1979 film The Black Stallion."
+  },
+  {
+    "id": "FH055",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Docs Keepin Time was a black American Quarter Horse who portrayed Black Beauty in the 1994 film."
+  },
+  {
+    "id": "FH056",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Docs Keepin Time also portrayed The Black in The Adventures of the Black Stallion television series."
+  },
+  {
+    "id": "FH057",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Docs Keepin Time had the barn name Justin and became one of Hollywood's best-known equine performers."
+  },
+  {
+    "id": "FH058",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Docs Keepin Time started out as a racehorse before becoming a screen horse."
+  },
+  {
+    "id": "FH059",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Docs Keepin Time is a perfect example of how a Quarter Horse can shine far beyond the racetrack."
+  },
+  {
+    "id": "FH060",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Hidalgo was a mustang made famous by the 2004 adventure film inspired by long-distance racing legends."
+  },
+  {
+    "id": "FH061",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Joey is the fictional horse at the heart of War Horse."
+  },
+  {
+    "id": "FH062",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Spirit is the animated mustang hero of Spirit: Stallion of the Cimarron."
+  },
+  {
+    "id": "FH063",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Shadowfax is Gandalf's legendary horse in The Lord of the Rings."
+  },
+  {
+    "id": "FH064",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Sleipnir is Odin's eight-legged horse in Norse mythology."
+  },
+  {
+    "id": "FH065",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Pegasus is the winged horse of Greek mythology."
+  },
+  {
+    "id": "FH066",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Balius and Xanthus were immortal horses associated with the Greek hero Achilles."
+  },
+  {
+    "id": "FH067",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Incitatus was the famous horse of the Roman emperor Caligula."
+  },
+  {
+    "id": "FH068",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Traveller was Robert E. Lee's well-known gray horse."
+  },
+  {
+    "id": "FH069",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Cincinnati was one of Ulysses S. Grant's favorite horses."
+  },
+  {
+    "id": "FH070",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Black Jack was a riderless horse used in U.S. military funerals."
+  },
+  {
+    "id": "FH071",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Beautiful Jim Key was famous for performing remarkable learned behaviors in public exhibitions."
+  },
+  {
+    "id": "FH072",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Nijinsky won the English Triple Crown in 1970."
+  },
+  {
+    "id": "FH073",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Mill Reef was a champion racehorse and influential sire."
+  },
+  {
+    "id": "FH074",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Brigadier Gerard won 17 of 18 starts and is a British racing legend."
+  },
+  {
+    "id": "FH075",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Sea-Bird is remembered for a dominant 1965 Prix de l'Arc de Triomphe win."
+  },
+  {
+    "id": "FH076",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Enable won the Prix de l'Arc de Triomphe twice."
+  },
+  {
+    "id": "FH077",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Treve won back-to-back Prix de l'Arc de Triomphe races."
+  },
+  {
+    "id": "FH078",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Flightline retired undefeated after a dominant 2022 Breeders' Cup Classic win."
+  },
+  {
+    "id": "FH079",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Flightline was rated extremely highly after only six career starts."
+  },
+  {
+    "id": "FH080",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Monomoy Girl won Breeders' Cup Distaff races in 2018 and 2020."
+  },
+  {
+    "id": "FH081",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Beholder won three Breeders' Cup races in different years."
+  },
+  {
+    "id": "FH082",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Songbird was a champion filly known for brilliant early speed."
+  },
+  {
+    "id": "FH083",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Lady's Secret was a gray champion mare nicknamed the Iron Lady."
+  },
+  {
+    "id": "FH084",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Personal Ensign retired undefeated after 13 starts."
+  },
+  {
+    "id": "FH085",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Genuine Risk became one of the few fillies to win the Kentucky Derby."
+  },
+  {
+    "id": "FH086",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Winning Colors became one of the few fillies to win the Kentucky Derby."
+  },
+  {
+    "id": "FH087",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Regret was the first filly to win the Kentucky Derby."
+  },
+  {
+    "id": "FH088",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Go Man Go was a legendary American Quarter Horse racehorse."
+  },
+  {
+    "id": "FH089",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Easy Jet was an influential American Quarter Horse racehorse and sire."
+  },
+  {
+    "id": "FH090",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Dash For Cash became one of the most influential Quarter Horse racing sires."
+  },
+  {
+    "id": "FH091",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Peppy San Badger became a legendary cutting horse known as Little Peppy."
+  },
+  {
+    "id": "FH092",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Doc Bar became a foundation influence in cutting and performance Quarter Horses."
+  },
+  {
+    "id": "FH093",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Wimpy P-1 was the first horse registered by the American Quarter Horse Association."
+  },
+  {
+    "id": "FH094",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ King P-234 became an influential foundation American Quarter Horse sire."
+  },
+  {
+    "id": "FH095",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Hollywood Dun It became a famous reining horse and sire."
+  },
+  {
+    "id": "FH096",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Scamper was Charmayne James' legendary barrel racing horse."
+  },
+  {
+    "id": "FH097",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Bozo was a famous barrel racing horse ridden by Kristie Peterson."
+  },
+  {
+    "id": "FH098",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Sham ran second to Secretariat in the 1973 Kentucky Derby and Preakness."
+  },
+  {
+    "id": "FH099",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Eclipse was an undefeated 18th-century racehorse whose name appears in many pedigrees."
+  },
+  {
+    "id": "FH100",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Messenger was an influential foundation sire for the Standardbred breed."
+  },
+  {
+    "id": "R001",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 The U.S. Triple Crown is made up of the Kentucky Derby, Preakness Stakes, and Belmont Stakes."
+  },
+  {
+    "id": "R002",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 The Kentucky Derby is traditionally run at Churchill Downs in Louisville, Kentucky."
+  },
+  {
+    "id": "R003",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The Preakness Stakes is traditionally associated with Pimlico Race Course in Maryland."
+  },
+  {
+    "id": "R004",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 The Belmont Stakes is the oldest of the three U.S. Triple Crown races."
+  },
+  {
+    "id": "R005",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 Only 13 horses have won the U.S. Triple Crown through 2026."
+  },
+  {
+    "id": "R006",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 Secretariat's 1973 Belmont Stakes win by 31 lengths is one of racing's most famous performances."
+  },
+  {
+    "id": "R007",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 Secretariat ran the 1973 Kentucky Derby in under two minutes, a record time that still stands."
+  },
+  {
+    "id": "R008",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 American Pharoah became the first U.S. Triple Crown winner in 37 years when he won in 2015."
+  },
+  {
+    "id": "R009",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 Justify won the 2018 U.S. Triple Crown while undefeated."
+  },
+  {
+    "id": "R010",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 Seattle Slew won the 1977 Triple Crown while undefeated at that point in his career."
+  },
+  {
+    "id": "R011",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Affirmed and Alydar had one of racing's greatest rivalries in 1978."
+  },
+  {
+    "id": "R012",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A furlong equals one-eighth of a mile."
+  },
+  {
+    "id": "R013",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Race distances in North America are often described in furlongs."
+  },
+  {
+    "id": "R014",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A jockey's balance can affect how efficiently a racehorse moves."
+  },
+  {
+    "id": "R015",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Thoroughbreds officially share a January 1 birthday in the Northern Hemisphere for racing age purposes."
+  },
+  {
+    "id": "R016",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 In the Southern Hemisphere, many racehorses officially age on August 1."
+  },
+  {
+    "id": "R017",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A maiden race is for horses that have not yet won a race."
+  },
+  {
+    "id": "R018",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A stakes race is a higher-level race that usually attracts better horses."
+  },
+  {
+    "id": "R019",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A graded stakes race is a top-quality race with a formal grade level."
+  },
+  {
+    "id": "R020",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 Grade 1 races are among the highest level of Thoroughbred racing."
+  },
+  {
+    "id": "R021",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Turf races are run on grass."
+  },
+  {
+    "id": "R022",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Dirt races are run on a dirt racing surface."
+  },
+  {
+    "id": "R023",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Synthetic tracks are engineered surfaces designed to perform differently from dirt or turf."
+  },
+  {
+    "id": "R024",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A handicap race assigns weights to horses to try to balance the field."
+  },
+  {
+    "id": "R025",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A claiming race allows horses to be purchased for a listed claiming price."
+  },
+  {
+    "id": "R026",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A photo finish uses a special finish-line camera to determine the result."
+  },
+  {
+    "id": "R027",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A steward is an official who reviews races and enforces racing rules."
+  },
+  {
+    "id": "R028",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A paddock is the area where racehorses are saddled and shown before a race."
+  },
+  {
+    "id": "R029",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 The starting gate helps release all horses at the same time."
+  },
+  {
+    "id": "R030",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 A horse that breaks slowly may lose position at the start."
+  },
+  {
+    "id": "R031",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A front-runner likes to race near or on the lead."
+  },
+  {
+    "id": "R032",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A closer often saves energy early and finishes strongly late."
+  },
+  {
+    "id": "R033",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Pace can shape a race by deciding how much energy horses spend early."
+  },
+  {
+    "id": "R034",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A fast early pace can help late-running horses."
+  },
+  {
+    "id": "R035",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A slow early pace can make it harder for closers to catch up."
+  },
+  {
+    "id": "R036",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Blinkers can help some racehorses focus forward."
+  },
+  {
+    "id": "R037",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Racehorses often work timed training distances called workouts or breezes."
+  },
+  {
+    "id": "R038",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A breeze is a controlled timed workout, not an all-out race."
+  },
+  {
+    "id": "R039",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Racehorses build fitness through gallops, breezes, rest, and recovery."
+  },
+  {
+    "id": "R040",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 A horse's stride, lungs, heart, soundness, and mindset all matter in racing."
+  },
+  {
+    "id": "R041",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Fillies are young female racehorses."
+  },
+  {
+    "id": "R042",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Colts are young male racehorses."
+  },
+  {
+    "id": "R043",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Geldings can race but cannot be used for breeding."
+  },
+  {
+    "id": "R044",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Mares sometimes return to racing after having foals, but it depends on the individual."
+  },
+  {
+    "id": "R045",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A sire is a horse's father."
+  },
+  {
+    "id": "R046",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A dam is a horse's mother."
+  },
+  {
+    "id": "R047",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Pedigrees track ancestry and can influence breeding decisions."
+  },
+  {
+    "id": "R048",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Speed figures are tools handicappers use to compare performances."
+  },
+  {
+    "id": "R049",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A track condition can affect performance, especially when the surface is wet or deep."
+  },
+  {
+    "id": "R050",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 A sloppy track is a wet dirt track with standing water on the surface."
+  },
+  {
+    "id": "R051",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A sealed track is packed down to help water run off."
+  },
+  {
+    "id": "R052",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Turf courses can be rated firm, good, yielding, or soft depending on moisture."
+  },
+  {
+    "id": "R053",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A pony horse helps escort racehorses before and after races."
+  },
+  {
+    "id": "R054",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Exercise riders do much of the daily riding that keeps racehorses fit."
+  },
+  {
+    "id": "R055",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Grooms handle daily care such as grooming, feeding, cooling out, and monitoring behavior."
+  },
+  {
+    "id": "R056",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Hotwalkers help cool horses down after exercise."
+  },
+  {
+    "id": "R057",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Farriers are essential in racing because hoof balance affects movement and soundness."
+  },
+  {
+    "id": "R058",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Veterinary checks help protect the welfare of racehorses."
+  },
+  {
+    "id": "R059",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Racehorses are athletes, so rest days matter as much as workouts."
+  },
+  {
+    "id": "R060",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 Some retired racehorses transition into jumping, dressage, eventing, trail riding, or therapy work."
+  },
+  {
+    "id": "R061",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Off-track Thoroughbreds are often called OTTBs."
+  },
+  {
+    "id": "R062",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 The Breeders' Cup is a major international racing championship event."
+  },
+  {
+    "id": "R063",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The Breeders' Cup Classic is one of North America's most prestigious races."
+  },
+  {
+    "id": "R064",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 The Melbourne Cup is one of Australia's most famous horse races."
+  },
+  {
+    "id": "R065",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 The Prix de l'Arc de Triomphe is one of Europe's most prestigious flat races."
+  },
+  {
+    "id": "R066",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The Grand National is a famous steeplechase in Britain."
+  },
+  {
+    "id": "R067",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Steeplechase races include jumps, unlike flat races."
+  },
+  {
+    "id": "R068",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Harness racing Standardbreds usually race at the trot or pace while pulling a sulky."
+  },
+  {
+    "id": "R069",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A sulky is the lightweight cart used in harness racing."
+  },
+  {
+    "id": "R070",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 Quarter Horse racing is especially known for explosive short-distance speed."
+  },
+  {
+    "id": "R071",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A racehorse can be talented and still need the right distance, surface, and race setup."
+  },
+  {
+    "id": "R072",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Some horses prefer sprint distances, while others excel at longer routes."
+  },
+  {
+    "id": "R073",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A sprinter relies on quick acceleration and high speed over shorter distances."
+  },
+  {
+    "id": "R074",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A stayer is a horse with stamina for longer races."
+  },
+  {
+    "id": "R075",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The phrase morning line refers to the odds estimate before betting begins."
+  },
+  {
+    "id": "R076",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A favorite is the horse expected by bettors to have the best chance to win."
+  },
+  {
+    "id": "R077",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 An upset happens when a less-favored horse wins."
+  },
+  {
+    "id": "R078",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A dead heat happens when two or more horses finish in an exact tie."
+  },
+  {
+    "id": "R079",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Silks are the colorful jackets and caps worn by jockeys to identify owners."
+  },
+  {
+    "id": "R080",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 A race call is the announcer's live description of the race."
+  },
+  {
+    "id": "R081",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The winner's circle is where winning horses, riders, trainers, and owners gather after a race."
+  },
+  {
+    "id": "R082",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A horse's ears during a race can reveal focus, effort, or curiosity."
+  },
+  {
+    "id": "R083",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Some racehorses prick their ears after taking the lead, making fans think they know they won."
+  },
+  {
+    "id": "R084",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The term hand ride means the jockey is encouraging the horse mostly without using the whip."
+  },
+  {
+    "id": "R085",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A horse winning geared down means the jockey eased up near the finish because the win was secure."
+  },
+  {
+    "id": "R086",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A wire-to-wire winner leads from the start to the finish."
+  },
+  {
+    "id": "R087",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A horse that wins by a nose wins by one of the smallest margins in racing."
+  },
+  {
+    "id": "R088",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A length is roughly the length of a horse and is used to describe winning margins."
+  },
+  {
+    "id": "R089",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A graded stakes winner is a horse that has won a graded stakes race."
+  },
+  {
+    "id": "R090",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 A black type horse has earned catalog recognition by placing or winning in important races."
+  },
+  {
+    "id": "R091",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Many racehorses have official lip tattoos or microchips for identification, depending on registry and era."
+  },
+  {
+    "id": "R092",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Microchips are now widely used for equine identification in racing and sport."
+  },
+  {
+    "id": "R093",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The fastest horse is not always the winner; race strategy matters."
+  },
+  {
+    "id": "R094",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A good trip means a horse had a favorable path and racing position."
+  },
+  {
+    "id": "R095",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A bad trip can include being blocked, racing wide, or getting bumped."
+  },
+  {
+    "id": "R096",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Horses can be disqualified if interference changes the outcome under the applicable rules."
+  },
+  {
+    "id": "R097",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Racehorses may train clockwise or counterclockwise depending on country and track."
+  },
+  {
+    "id": "R098",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Racing terminology varies around the world, which makes international racing extra fun."
+  },
+  {
+    "id": "R099",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Great racehorses often become legends because of both records and storylines."
+  },
+  {
+    "id": "R100",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 Horse racing has centuries of history, but modern welfare, safety, and aftercare remain major priorities."
+  },
+  {
+    "id": "A001",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse has a large heart and lungs to support athletic movement."
+  },
+  {
+    "id": "A002",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's hoof is made mostly of keratin, the same structural protein family found in human nails."
+  },
+  {
+    "id": "A003",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 The frog is the V-shaped structure on the underside of the hoof."
+  },
+  {
+    "id": "A004",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The hoof wall protects sensitive inner structures of the foot."
+  },
+  {
+    "id": "A005",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The coffin bone sits inside the hoof capsule."
+  },
+  {
+    "id": "A006",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 The pastern helps absorb shock between the hoof and the leg."
+  },
+  {
+    "id": "A007",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The fetlock is often compared to a human knuckle, but it is not an ankle."
+  },
+  {
+    "id": "A008",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The cannon bone is a major bone in the lower leg."
+  },
+  {
+    "id": "A009",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 The hock is a powerful joint in the hind leg."
+  },
+  {
+    "id": "A010",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The stifle is a hind-leg joint roughly comparable to a human knee."
+  },
+  {
+    "id": "A011",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's real knee is on the front leg and is anatomically closer to a human wrist."
+  },
+  {
+    "id": "A012",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Horses have no collarbone, which allows a long stride but makes shoulder muscles very important."
+  },
+  {
+    "id": "A013",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's back carries weight best when the core and topline muscles are conditioned."
+  },
+  {
+    "id": "A014",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The withers are part of the horse's shoulder area and help hold a saddle in place."
+  },
+  {
+    "id": "A015",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's neck helps with balance during movement."
+  },
+  {
+    "id": "A016",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The mane grows from the crest of the neck."
+  },
+  {
+    "id": "A017",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The tail is an extension of the spine with long hair growing from the dock."
+  },
+  {
+    "id": "A018",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Horses have a small stomach compared with their overall body size."
+  },
+  {
+    "id": "A019",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses are hindgut fermenters, meaning much fiber digestion happens in the cecum and colon."
+  },
+  {
+    "id": "A020",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The cecum acts like a fermentation vat for plant fiber."
+  },
+  {
+    "id": "A021",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Sudden feed changes can disrupt the horse's digestive system."
+  },
+  {
+    "id": "A022",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses produce saliva while chewing, which helps buffer stomach acid."
+  },
+  {
+    "id": "A023",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Long-stem forage encourages chewing and saliva production."
+  },
+  {
+    "id": "A024",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's incisors are used for biting off grass."
+  },
+  {
+    "id": "A025",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's molars and premolars grind fibrous food."
+  },
+  {
+    "id": "A026",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horse teeth wear down from grinding plants and grit."
+  },
+  {
+    "id": "A027",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Horse teeth continue erupting for much of the horse's life."
+  },
+  {
+    "id": "A028",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Dental points can develop and may need veterinary dental care."
+  },
+  {
+    "id": "A029",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Wolf teeth are small teeth that some horses have in front of the cheek teeth."
+  },
+  {
+    "id": "A030",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Canine teeth are more common in male horses than mares."
+  },
+  {
+    "id": "A031",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's eyes are placed on the sides of the head for wide vision."
+  },
+  {
+    "id": "A032",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses have both monocular and binocular vision zones."
+  },
+  {
+    "id": "A033",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's horizontal pupil helps with scanning the horizon."
+  },
+  {
+    "id": "A034",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses have a third eyelid that helps protect the eye."
+  },
+  {
+    "id": "A035",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's ears contain many muscles that allow expressive movement."
+  },
+  {
+    "id": "A036",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 The nostrils expand during exercise to move more air."
+  },
+  {
+    "id": "A037",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses are obligate nasal breathers."
+  },
+  {
+    "id": "A038",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's guttural pouches are air-filled structures unique to equids and a few related animals."
+  },
+  {
+    "id": "A039",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Horses use large muscles in the hindquarters for propulsion."
+  },
+  {
+    "id": "A040",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The gluteal muscles help drive the hind end forward."
+  },
+  {
+    "id": "A041",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Tendons connect muscle to bone."
+  },
+  {
+    "id": "A042",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Ligaments connect bone to bone."
+  },
+  {
+    "id": "A043",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The superficial digital flexor tendon helps support and move the lower limb."
+  },
+  {
+    "id": "A044",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The deep digital flexor tendon runs down the limb and attaches near the coffin bone."
+  },
+  {
+    "id": "A045",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 The suspensory ligament helps support the fetlock."
+  },
+  {
+    "id": "A046",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's skin can twitch to shake off insects."
+  },
+  {
+    "id": "A047",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Chestnuts are small callus-like growths on the inside of a horse's legs."
+  },
+  {
+    "id": "A048",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Ergots are small growths behind the fetlock in many horses."
+  },
+  {
+    "id": "A049",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses can develop calluses where tack rubs if equipment does not fit properly."
+  },
+  {
+    "id": "A050",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's coat can help insulate against cold."
+  },
+  {
+    "id": "A051",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Sweat evaporating from the coat helps cool the horse."
+  },
+  {
+    "id": "A052",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Lather from sweat comes from proteins and surfactants in horse sweat."
+  },
+  {
+    "id": "A053",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's normal resting respiration is much slower than during hard exercise."
+  },
+  {
+    "id": "A054",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's pulse can be felt under the jaw, behind the elbow, or near the fetlock arteries."
+  },
+  {
+    "id": "A055",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Digital pulses in the foot can become stronger with inflammation or hoof pain."
+  },
+  {
+    "id": "A056",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Laminitis involves inflammation and damage in the structures that connect hoof wall and coffin bone."
+  },
+  {
+    "id": "A057",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Founder is often used to describe severe or chronic consequences of laminitis."
+  },
+  {
+    "id": "A058",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Colic means abdominal pain and can have many causes."
+  },
+  {
+    "id": "A059",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Choke in horses is an esophageal blockage, not an airway blockage like in humans."
+  },
+  {
+    "id": "A060",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Horses cannot vomit easily because of anatomical features of the stomach and esophagus."
+  },
+  {
+    "id": "A061",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's spleen can store and release red blood cells during exertion."
+  },
+  {
+    "id": "A062",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The large colon has bends where impactions or gas can sometimes cause problems."
+  },
+  {
+    "id": "A063",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's gut contains microbes that help break down fiber."
+  },
+  {
+    "id": "A064",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Antibiotics, illness, stress, and diet changes can affect gut microbes."
+  },
+  {
+    "id": "A065",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's body condition score helps estimate fat cover."
+  },
+  {
+    "id": "A066",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Cresty neck scoring can help monitor fat deposits in some horses."
+  },
+  {
+    "id": "A067",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Muscle development over the topline can reflect fitness, nutrition, age, and comfort."
+  },
+  {
+    "id": "A068",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses grow most rapidly during early life."
+  },
+  {
+    "id": "A069",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Growth plates close at different ages depending on the bone and individual horse."
+  },
+  {
+    "id": "A070",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Young horses need careful conditioning because their bodies are still developing."
+  },
+  {
+    "id": "A071",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Mares have an approximately 11-month pregnancy."
+  },
+  {
+    "id": "A072",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Foals are born with long legs that help them move quickly soon after birth."
+  },
+  {
+    "id": "A073",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Foal hooves are covered by soft tissue at birth that protects the mare during delivery."
+  },
+  {
+    "id": "A074",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A newborn foal's first milk intake is important for immune protection."
+  },
+  {
+    "id": "A075",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 A horse's immune system can respond to vaccines by building protection against disease."
+  },
+  {
+    "id": "A076",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Deworming plans are best based on veterinary guidance and parasite risk."
+  },
+  {
+    "id": "A077",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Fecal egg counts can help guide parasite control programs."
+  },
+  {
+    "id": "A078",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Vaccination needs can vary by region, travel, age, and exposure."
+  },
+  {
+    "id": "A079",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Hoof growth rate can vary with season, nutrition, age, and individual biology."
+  },
+  {
+    "id": "A080",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A balanced trim can affect comfort and movement."
+  },
+  {
+    "id": "A081",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Shoes can protect or support some horses, while others do well barefoot."
+  },
+  {
+    "id": "A082",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 The right hoof-care plan depends on the horse, workload, footing, and health."
+  },
+  {
+    "id": "A083",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Saddle fit can affect comfort, behavior, and performance."
+  },
+  {
+    "id": "A084",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Pain can show up as behavior changes, training problems, or reluctance to move."
+  },
+  {
+    "id": "A085",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A lame horse is showing abnormal movement that may come from pain, weakness, or mechanical issues."
+  },
+  {
+    "id": "A086",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Flexion tests are one tool veterinarians may use during lameness exams."
+  },
+  {
+    "id": "A087",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Ultrasound can help evaluate soft tissue injuries."
+  },
+  {
+    "id": "A088",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Radiographs can help evaluate bones and joints."
+  },
+  {
+    "id": "A089",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's temperature, pulse, and respiration are basic health checks."
+  },
+  {
+    "id": "A090",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Knowing a horse's normal vital signs helps spot changes early."
+  },
+  {
+    "id": "A091",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horses need gradual conditioning to build tendons, ligaments, muscles, and cardiovascular fitness."
+  },
+  {
+    "id": "A092",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Cooling out after exercise helps bring heart rate and respiration back toward normal."
+  },
+  {
+    "id": "A093",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Dehydration can affect performance, digestion, and overall health."
+  },
+  {
+    "id": "A094",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Electrolytes can matter after heavy sweating, especially in heat or long work."
+  },
+  {
+    "id": "A095",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 A horse's diet should be matched to age, workload, health, and forage quality."
+  },
+  {
+    "id": "A096",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Too much rich feed can be risky for some horses."
+  },
+  {
+    "id": "A097",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Pasture quality changes with season, weather, and management."
+  },
+  {
+    "id": "A098",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Senior horses may need soaked feed or special diets if chewing becomes difficult."
+  },
+  {
+    "id": "A099",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "rare",
+    "text": "🟡 Veterinary advice is important when a horse stops eating, acts painful, or shows signs of colic."
+  },
+  {
+    "id": "A100",
+    "category": "health",
+    "categoryLabel": "Anatomy & Health Facts",
+    "rarity": "uncommon",
+    "text": "🟡 Horse anatomy is full of tradeoffs: speed, size, digestion, and survival all shaped the modern horse."
+  },
+  {
+    "id": "H001",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horses were domesticated thousands of years ago and changed human travel, farming, and warfare."
+  },
+  {
+    "id": "H002",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Early domestic horses helped people move farther and faster than walking allowed."
+  },
+  {
+    "id": "H003",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Horse-drawn vehicles transformed trade and communication long before engines existed."
+  },
+  {
+    "id": "H004",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Chariots were important in many ancient cultures for war, ceremony, and sport."
+  },
+  {
+    "id": "H005",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Cavalry changed battlefield tactics for centuries."
+  },
+  {
+    "id": "H006",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Mongolian horse culture is famous for endurance, mobility, and horsemanship."
+  },
+  {
+    "id": "H007",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Mongol armies relied on hardy steppe horses and skilled mounted archery."
+  },
+  {
+    "id": "H008",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The ancient Scythians were known as expert horse people of the Eurasian steppe."
+  },
+  {
+    "id": "H009",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Horses appear in ancient Greek, Roman, Norse, Celtic, and many other mythologies."
+  },
+  {
+    "id": "H010",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "legendary",
+    "text": "🔴 Pegasus is one of the most famous horses in Greek mythology."
+  },
+  {
+    "id": "H011",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "legendary",
+    "text": "🔴 Sleipnir is Odin's eight-legged horse in Norse mythology."
+  },
+  {
+    "id": "H012",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The Trojan Horse was not a real horse but became one of literature's most famous horse symbols."
+  },
+  {
+    "id": "H013",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Medieval knights often needed several horses for travel, battle, and baggage."
+  },
+  {
+    "id": "H014",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 A destrier was a prized medieval warhorse type, not a modern breed."
+  },
+  {
+    "id": "H015",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 A palfrey was a smoother-riding medieval saddle horse."
+  },
+  {
+    "id": "H016",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 A rouncey was a general-purpose medieval riding horse."
+  },
+  {
+    "id": "H017",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Jousting required specialized training for both horse and rider."
+  },
+  {
+    "id": "H018",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Horses were essential to medieval messengers and couriers."
+  },
+  {
+    "id": "H019",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Pack horses carried goods through terrain where carts could not travel."
+  },
+  {
+    "id": "H020",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 Before railroads, stagecoach horses helped connect towns and cities."
+  },
+  {
+    "id": "H021",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Pony Express riders changed horses frequently to move mail quickly across long distances."
+  },
+  {
+    "id": "H022",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Pony Express lasted only about 18 months but became an American legend."
+  },
+  {
+    "id": "H023",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horses pulled fire engines before motor vehicles became common."
+  },
+  {
+    "id": "H024",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Police horses are still used in some cities for visibility, crowd work, and patrols."
+  },
+  {
+    "id": "H025",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Mounted search and rescue teams can cover terrain vehicles cannot reach easily."
+  },
+  {
+    "id": "H026",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horses were central to ranch work in the American West."
+  },
+  {
+    "id": "H027",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Cowboys depended on horses for herding cattle across large distances."
+  },
+  {
+    "id": "H028",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Vaquero traditions strongly influenced western riding in North America."
+  },
+  {
+    "id": "H029",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The lariat and saddle traditions of the West have deep Spanish and Mexican roots."
+  },
+  {
+    "id": "H030",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 Native American horse cultures developed rapidly after horses returned to the Americas."
+  },
+  {
+    "id": "H031",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Comanche became famous for skilled mounted warfare and horsemanship."
+  },
+  {
+    "id": "H032",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Mustangs descend from escaped and released domestic horses."
+  },
+  {
+    "id": "H033",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Wild Horse and Burro herds in the U.S. are managed on public lands."
+  },
+  {
+    "id": "H034",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Iceland passed strict rules against importing horses to protect the island's herds."
+  },
+  {
+    "id": "H035",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Icelandic horses that leave Iceland generally cannot return, helping protect herd health."
+  },
+  {
+    "id": "H036",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The Icelandic horse has been isolated for centuries, which helped preserve its traits."
+  },
+  {
+    "id": "H037",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Arabian horses influenced many later breeds through endurance, refinement, and breeding value."
+  },
+  {
+    "id": "H038",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Thoroughbreds trace to foundation stallions crossed with British mares."
+  },
+  {
+    "id": "H039",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Standardbreds developed largely for harness racing."
+  },
+  {
+    "id": "H040",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 Quarter Horses developed from colonial sprinting, ranch work, and stock-horse traditions."
+  },
+  {
+    "id": "H041",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Draft horses powered farms before tractors became common."
+  },
+  {
+    "id": "H042",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Clydesdales, Shires, Percherons, and Belgians all became important heavy-work horses."
+  },
+  {
+    "id": "H043",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Canals, mines, farms, and city delivery systems once depended heavily on working horses."
+  },
+  {
+    "id": "H044",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horse manure was a major urban issue before cars replaced many city horses."
+  },
+  {
+    "id": "H045",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The shift from horse transport to cars changed cities dramatically."
+  },
+  {
+    "id": "H046",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 World War I used millions of horses and mules for transport, cavalry, and artillery support."
+  },
+  {
+    "id": "H047",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Many war horses faced harsh conditions, mud, noise, and exhaustion."
+  },
+  {
+    "id": "H048",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The Animals in War Memorial in London honors animals used in military service."
+  },
+  {
+    "id": "H049",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Sergeant Reckless became famous for carrying ammunition during the Korean War."
+  },
+  {
+    "id": "H050",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 Cavalry traditions still survive in ceremonial units around the world."
+  },
+  {
+    "id": "H051",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The Spanish Riding School is famous for classical dressage and Lipizzaner horses."
+  },
+  {
+    "id": "H052",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Classical dressage developed from training systems that prized balance, collection, and obedience."
+  },
+  {
+    "id": "H053",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Olympic equestrian sports are dressage, eventing, and show jumping."
+  },
+  {
+    "id": "H054",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Equestrian sport is one of the few Olympic areas where men and women compete directly against each other."
+  },
+  {
+    "id": "H055",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horse racing has ancient roots but modern racing rules vary by country."
+  },
+  {
+    "id": "H056",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Kentucky Derby began in 1875."
+  },
+  {
+    "id": "H057",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The Belmont Stakes began in 1867."
+  },
+  {
+    "id": "H058",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Preakness Stakes began in 1873."
+  },
+  {
+    "id": "H059",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Grand National began in the 19th century and became one of the world's famous steeplechases."
+  },
+  {
+    "id": "H060",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 The Melbourne Cup is known as the race that stops a nation in Australia."
+  },
+  {
+    "id": "H061",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Prix de l'Arc de Triomphe is a major European championship race."
+  },
+  {
+    "id": "H062",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 The Breeders' Cup began in 1984."
+  },
+  {
+    "id": "H063",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Horse shows became popular ways to compare breeding, training, and performance."
+  },
+  {
+    "id": "H064",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Rodeo grew from practical ranch skills turned into competition."
+  },
+  {
+    "id": "H065",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Barrel racing tests speed, agility, and tight turns around a cloverleaf pattern."
+  },
+  {
+    "id": "H066",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Cutting developed from separating cattle from a herd."
+  },
+  {
+    "id": "H067",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Reining patterns showcase controlled spins, sliding stops, circles, and lead changes."
+  },
+  {
+    "id": "H068",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Driving competitions preserve and modernize horse-and-carriage skills."
+  },
+  {
+    "id": "H069",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Fox hunting traditions influenced many sport-horse types and riding styles."
+  },
+  {
+    "id": "H070",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "epic",
+    "text": "🔴 Side-saddle riding allowed women in restrictive historical clothing to ride according to social rules of the time."
+  },
+  {
+    "id": "H071",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Modern riders use side-saddle mainly for tradition, showing, and historical interest."
+  },
+  {
+    "id": "H072",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 Horse brasses were decorative ornaments used on harnesses, especially in Britain."
+  },
+  {
+    "id": "H073",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Horseshoes have been used for centuries to protect working horses' hooves."
+  },
+  {
+    "id": "H074",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "uncommon",
+    "text": "🔴 Farriery became a highly skilled trade because hoof care is essential to working horses."
+  },
+  {
+    "id": "H075",
+    "category": "history",
+    "categoryLabel": "History & Mythology Facts",
+    "rarity": "rare",
+    "text": "🔴 The word cavalry comes from roots connected to horsemen and horses."
+  },
+  {
+    "id": "F001",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses can sleep standing up, which makes them the original masters of the power nap."
+  },
+  {
+    "id": "F002",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse has one big toe on each foot. Evolution really said, one hoof to rule them all."
+  },
+  {
+    "id": "F003",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses cannot vomit, which is one reason they take snack choices very seriously."
+  },
+  {
+    "id": "F004",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse may spook at a plastic bag and then bravely investigate a tractor five minutes later."
+  },
+  {
+    "id": "F005",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses are basically 1,000-pound toddlers with hooves and opinions."
+  },
+  {
+    "id": "F006",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can spot one suspicious rock in a field it has lived in for ten years."
+  },
+  {
+    "id": "F007",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses have excellent hearing, especially when someone opens a feed bin."
+  },
+  {
+    "id": "F008",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's favorite flavor is usually whatever you are trying to keep away from them."
+  },
+  {
+    "id": "F009",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses can recognize routines, especially the part where dinner is late by six seconds."
+  },
+  {
+    "id": "F010",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A clean horse in a muddy pasture is a temporary state of matter."
+  },
+  {
+    "id": "F011",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Bathing a horse is just preparing a clean canvas for the next roll."
+  },
+  {
+    "id": "F012",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's fly mask makes it look like it is going to rob a tiny bank."
+  },
+  {
+    "id": "F013",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses do not need a watch to know feeding time; they are the watch."
+  },
+  {
+    "id": "F014",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse will ignore an expensive toy but worship a traffic cone."
+  },
+  {
+    "id": "F015",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses are herd animals, which means drama can come with pasture politics."
+  },
+  {
+    "id": "F016",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 If a horse stares into the distance, it may be seeing danger or one leaf moving suspiciously."
+  },
+  {
+    "id": "F017",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's dramatic sigh can make you feel personally judged."
+  },
+  {
+    "id": "F018",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses are experts at finding the one burr patch in an entire field."
+  },
+  {
+    "id": "F019",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse with a fresh braid has approximately seven minutes before chaos begins."
+  },
+  {
+    "id": "F020",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses can be brave, majestic, and absolutely terrified of a puddle."
+  },
+  {
+    "id": "F021",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 The most expensive horse treat is the one they spit out immediately."
+  },
+  {
+    "id": "F022",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can hear a peppermint wrapper from another dimension."
+  },
+  {
+    "id": "F023",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A pony is not a baby horse; it is a compact chaos unit."
+  },
+  {
+    "id": "F024",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horse hair gets everywhere, including places no horse has ever been."
+  },
+  {
+    "id": "F025",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A horse's winter coat is nature's glitter: once it sheds, it is everywhere forever."
+  },
+  {
+    "id": "F026",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses invented side-eye before humans had group chats."
+  },
+  {
+    "id": "F027",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's ears are basically mood subtitles."
+  },
+  {
+    "id": "F028",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 When both ears go forward, the horse is downloading information."
+  },
+  {
+    "id": "F029",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 When ears go back, the horse is leaving a strongly worded review."
+  },
+  {
+    "id": "F030",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses use body language, which is great until the body language is a flying hoof."
+  },
+  {
+    "id": "F031",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can turn a simple vet appointment into a full theatrical production."
+  },
+  {
+    "id": "F032",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horse people own more buckets than some hardware stores."
+  },
+  {
+    "id": "F033",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Every barn has one horse that believes it is the manager."
+  },
+  {
+    "id": "F034",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Every barn has one pony that actually is the manager."
+  },
+  {
+    "id": "F035",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses can sleep lying down, but only after choosing the most dramatic location possible."
+  },
+  {
+    "id": "F036",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse rolling after a bath is not betrayal; it is tradition."
+  },
+  {
+    "id": "F037",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse that refuses clean water may immediately drink from a questionable puddle."
+  },
+  {
+    "id": "F038",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses have a wide field of vision, so yes, they saw you trip."
+  },
+  {
+    "id": "F039",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses have blind spots, but somehow still know when you have snacks."
+  },
+  {
+    "id": "F040",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 The phrase easy keeper means the horse gains weight by looking at grass."
+  },
+  {
+    "id": "F041",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's mane can look majestic in photos and like a bird nest five minutes later."
+  },
+  {
+    "id": "F042",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 If horses had pockets, they would be full of hay, dirt, and stolen treats."
+  },
+  {
+    "id": "F043",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can step on your foot with surgical precision."
+  },
+  {
+    "id": "F044",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's favorite place to stand is wherever you need to sweep."
+  },
+  {
+    "id": "F045",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses are proof that beauty and nonsense can coexist perfectly."
+  },
+  {
+    "id": "F046",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse trailer turns some horses into philosophers considering every life choice."
+  },
+  {
+    "id": "F047",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses can learn words, but they mostly obey the word dinner."
+  },
+  {
+    "id": "F048",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse that hears the farrier may suddenly remember an urgent appointment elsewhere."
+  },
+  {
+    "id": "F049",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses may not understand money, which is good because they are expensive."
+  },
+  {
+    "id": "F050",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A horse's talent for removing shoes is both impressive and financially rude."
+  },
+  {
+    "id": "F051",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horse owners know that white socks are never white for long."
+  },
+  {
+    "id": "F052",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A gray horse is a beautiful creature designed to test stain-removal skills."
+  },
+  {
+    "id": "F053",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Chestnut mare jokes are stereotypes, but some chestnut mares absolutely read the script."
+  },
+  {
+    "id": "F054",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A gelding can be calm, goofy, noble, or all three before breakfast."
+  },
+  {
+    "id": "F055",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A stallion is a horse with extra opinions and a marketing department."
+  },
+  {
+    "id": "F056",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A foal is mostly legs, curiosity, and sudden naps."
+  },
+  {
+    "id": "F057",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's first law of physics: hay must leave the feeder and cover the floor."
+  },
+  {
+    "id": "F058",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can find the sharpest object in a padded stall with mysterious accuracy."
+  },
+  {
+    "id": "F059",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horse blankets are expensive mud collectors with straps."
+  },
+  {
+    "id": "F060",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A hoof pick is a tiny shovel for archaeological discoveries."
+  },
+  {
+    "id": "F061",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses make every fence a suggestion if the grass is greener elsewhere."
+  },
+  {
+    "id": "F062",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 The grass is always greener on the side of the fence with no permission."
+  },
+  {
+    "id": "F063",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can make a carrot disappear faster than a magician."
+  },
+  {
+    "id": "F064",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 The crunch of a horse eating an apple is oddly satisfying."
+  },
+  {
+    "id": "F065",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses do not gossip, but pasture body language says otherwise."
+  },
+  {
+    "id": "F066",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can make eye contact in a way that says you are late with dinner."
+  },
+  {
+    "id": "F067",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 The barn cat may be in charge, but the lead mare filed the paperwork."
+  },
+  {
+    "id": "F068",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horse shows are where humans pay money to be judged by both officials and their horse."
+  },
+  {
+    "id": "F069",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can be spotless at 8:00 and swamp creature by 8:07."
+  },
+  {
+    "id": "F070",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A horse's favorite grooming brush is whichever one you just dropped."
+  },
+  {
+    "id": "F071",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses can be trained to piaffe, jump, race, and avoid the tiny scary corner forever."
+  },
+  {
+    "id": "F072",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse spooking at its own shadow is technically self-awareness with flair."
+  },
+  {
+    "id": "F073",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses have strong memories, especially for the location of treats."
+  },
+  {
+    "id": "F074",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 The fastest gait is gallop; the fastest barn movement is toward the feed room."
+  },
+  {
+    "id": "F075",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A horse can detect a hidden peppermint with forensic accuracy."
+  }
+]

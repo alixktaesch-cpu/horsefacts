@@ -1,0 +1,527 @@
+[
+  {
+    "id": "F001",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses can sleep standing up, which makes them the original masters of the power nap."
+  },
+  {
+    "id": "F002",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse has one big toe on each foot. Evolution really said, one hoof to rule them all."
+  },
+  {
+    "id": "F003",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses cannot vomit, which is one reason they take snack choices very seriously."
+  },
+  {
+    "id": "F004",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse may spook at a plastic bag and then bravely investigate a tractor five minutes later."
+  },
+  {
+    "id": "F005",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses are basically 1,000-pound toddlers with hooves and opinions."
+  },
+  {
+    "id": "F006",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can spot one suspicious rock in a field it has lived in for ten years."
+  },
+  {
+    "id": "F007",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses have excellent hearing, especially when someone opens a feed bin."
+  },
+  {
+    "id": "F008",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's favorite flavor is usually whatever you are trying to keep away from them."
+  },
+  {
+    "id": "F009",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses can recognize routines, especially the part where dinner is late by six seconds."
+  },
+  {
+    "id": "F010",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A clean horse in a muddy pasture is a temporary state of matter."
+  },
+  {
+    "id": "F011",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Bathing a horse is just preparing a clean canvas for the next roll."
+  },
+  {
+    "id": "F012",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's fly mask makes it look like it is going to rob a tiny bank."
+  },
+  {
+    "id": "F013",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses do not need a watch to know feeding time; they are the watch."
+  },
+  {
+    "id": "F014",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse will ignore an expensive toy but worship a traffic cone."
+  },
+  {
+    "id": "F015",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses are herd animals, which means drama can come with pasture politics."
+  },
+  {
+    "id": "F016",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 If a horse stares into the distance, it may be seeing danger or one leaf moving suspiciously."
+  },
+  {
+    "id": "F017",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's dramatic sigh can make you feel personally judged."
+  },
+  {
+    "id": "F018",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses are experts at finding the one burr patch in an entire field."
+  },
+  {
+    "id": "F019",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse with a fresh braid has approximately seven minutes before chaos begins."
+  },
+  {
+    "id": "F020",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses can be brave, majestic, and absolutely terrified of a puddle."
+  },
+  {
+    "id": "F021",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 The most expensive horse treat is the one they spit out immediately."
+  },
+  {
+    "id": "F022",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can hear a peppermint wrapper from another dimension."
+  },
+  {
+    "id": "F023",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A pony is not a baby horse; it is a compact chaos unit."
+  },
+  {
+    "id": "F024",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horse hair gets everywhere, including places no horse has ever been."
+  },
+  {
+    "id": "F025",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A horse's winter coat is nature's glitter: once it sheds, it is everywhere forever."
+  },
+  {
+    "id": "F026",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses invented side-eye before humans had group chats."
+  },
+  {
+    "id": "F027",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's ears are basically mood subtitles."
+  },
+  {
+    "id": "F028",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 When both ears go forward, the horse is downloading information."
+  },
+  {
+    "id": "F029",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 When ears go back, the horse is leaving a strongly worded review."
+  },
+  {
+    "id": "F030",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses use body language, which is great until the body language is a flying hoof."
+  },
+  {
+    "id": "F031",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can turn a simple vet appointment into a full theatrical production."
+  },
+  {
+    "id": "F032",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horse people own more buckets than some hardware stores."
+  },
+  {
+    "id": "F033",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Every barn has one horse that believes it is the manager."
+  },
+  {
+    "id": "F034",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Every barn has one pony that actually is the manager."
+  },
+  {
+    "id": "F035",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses can sleep lying down, but only after choosing the most dramatic location possible."
+  },
+  {
+    "id": "F036",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse rolling after a bath is not betrayal; it is tradition."
+  },
+  {
+    "id": "F037",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse that refuses clean water may immediately drink from a questionable puddle."
+  },
+  {
+    "id": "F038",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses have a wide field of vision, so yes, they saw you trip."
+  },
+  {
+    "id": "F039",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses have blind spots, but somehow still know when you have snacks."
+  },
+  {
+    "id": "F040",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 The phrase easy keeper means the horse gains weight by looking at grass."
+  },
+  {
+    "id": "F041",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's mane can look majestic in photos and like a bird nest five minutes later."
+  },
+  {
+    "id": "F042",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 If horses had pockets, they would be full of hay, dirt, and stolen treats."
+  },
+  {
+    "id": "F043",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can step on your foot with surgical precision."
+  },
+  {
+    "id": "F044",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's favorite place to stand is wherever you need to sweep."
+  },
+  {
+    "id": "F045",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses are proof that beauty and nonsense can coexist perfectly."
+  },
+  {
+    "id": "F046",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse trailer turns some horses into philosophers considering every life choice."
+  },
+  {
+    "id": "F047",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses can learn words, but they mostly obey the word dinner."
+  },
+  {
+    "id": "F048",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse that hears the farrier may suddenly remember an urgent appointment elsewhere."
+  },
+  {
+    "id": "F049",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses may not understand money, which is good because they are expensive."
+  },
+  {
+    "id": "F050",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A horse's talent for removing shoes is both impressive and financially rude."
+  },
+  {
+    "id": "F051",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horse owners know that white socks are never white for long."
+  },
+  {
+    "id": "F052",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A gray horse is a beautiful creature designed to test stain-removal skills."
+  },
+  {
+    "id": "F053",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Chestnut mare jokes are stereotypes, but some chestnut mares absolutely read the script."
+  },
+  {
+    "id": "F054",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A gelding can be calm, goofy, noble, or all three before breakfast."
+  },
+  {
+    "id": "F055",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A stallion is a horse with extra opinions and a marketing department."
+  },
+  {
+    "id": "F056",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A foal is mostly legs, curiosity, and sudden naps."
+  },
+  {
+    "id": "F057",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse's first law of physics: hay must leave the feeder and cover the floor."
+  },
+  {
+    "id": "F058",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can find the sharpest object in a padded stall with mysterious accuracy."
+  },
+  {
+    "id": "F059",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horse blankets are expensive mud collectors with straps."
+  },
+  {
+    "id": "F060",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A hoof pick is a tiny shovel for archaeological discoveries."
+  },
+  {
+    "id": "F061",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses make every fence a suggestion if the grass is greener elsewhere."
+  },
+  {
+    "id": "F062",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 The grass is always greener on the side of the fence with no permission."
+  },
+  {
+    "id": "F063",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can make a carrot disappear faster than a magician."
+  },
+  {
+    "id": "F064",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 The crunch of a horse eating an apple is oddly satisfying."
+  },
+  {
+    "id": "F065",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 Horses do not gossip, but pasture body language says otherwise."
+  },
+  {
+    "id": "F066",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can make eye contact in a way that says you are late with dinner."
+  },
+  {
+    "id": "F067",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 The barn cat may be in charge, but the lead mare filed the paperwork."
+  },
+  {
+    "id": "F068",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horse shows are where humans pay money to be judged by both officials and their horse."
+  },
+  {
+    "id": "F069",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse can be spotless at 8:00 and swamp creature by 8:07."
+  },
+  {
+    "id": "F070",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A horse's favorite grooming brush is whichever one you just dropped."
+  },
+  {
+    "id": "F071",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses can be trained to piaffe, jump, race, and avoid the tiny scary corner forever."
+  },
+  {
+    "id": "F072",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 A horse spooking at its own shadow is technically self-awareness with flair."
+  },
+  {
+    "id": "F073",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 Horses have strong memories, especially for the location of treats."
+  },
+  {
+    "id": "F074",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "uncommon",
+    "text": "🟤 The fastest gait is gallop; the fastest barn movement is toward the feed room."
+  },
+  {
+    "id": "F075",
+    "category": "funny",
+    "categoryLabel": "Funny Twitch Facts",
+    "rarity": "rare",
+    "text": "🟤 A horse can detect a hidden peppermint with forensic accuracy."
+  }
+]

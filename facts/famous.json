@@ -1,0 +1,702 @@
+[
+  {
+    "id": "FH001",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Secretariat won the 1973 U.S. Triple Crown and still holds record times in all three Triple Crown races."
+  },
+  {
+    "id": "FH002",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Man o' War won 20 of 21 races and is often ranked among the greatest American racehorses."
+  },
+  {
+    "id": "FH003",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Seabiscuit became a Depression-era racing hero and famous underdog story."
+  },
+  {
+    "id": "FH004",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Citation won the 1948 U.S. Triple Crown and became the first Thoroughbred to earn one million dollars."
+  },
+  {
+    "id": "FH005",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ War Admiral won the 1937 U.S. Triple Crown and later met Seabiscuit in a famous match race."
+  },
+  {
+    "id": "FH006",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Ruffian was an undefeated champion filly before her tragic final match race."
+  },
+  {
+    "id": "FH007",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Zenyatta won 19 of 20 starts and became famous for her late-running style."
+  },
+  {
+    "id": "FH008",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Winx won 33 consecutive races in Australia, including 25 Group 1 victories."
+  },
+  {
+    "id": "FH009",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Frankel retired undefeated after 14 wins and is considered one of the greatest modern racehorses."
+  },
+  {
+    "id": "FH010",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Black Caviar retired undefeated after 25 wins in Australia."
+  },
+  {
+    "id": "FH011",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Phar Lap became an Australian and New Zealand racing legend during the Great Depression."
+  },
+  {
+    "id": "FH012",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ American Pharoah won the 2015 U.S. Triple Crown and then the Breeders' Cup Classic."
+  },
+  {
+    "id": "FH013",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Justify won the 2018 U.S. Triple Crown while undefeated."
+  },
+  {
+    "id": "FH014",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Seattle Slew won the 1977 U.S. Triple Crown while undefeated at the time."
+  },
+  {
+    "id": "FH015",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Affirmed won the 1978 U.S. Triple Crown after memorable duels with Alydar."
+  },
+  {
+    "id": "FH016",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Alydar finished second to Affirmed in all three 1978 Triple Crown races."
+  },
+  {
+    "id": "FH017",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Kelso was named U.S. Horse of the Year five times."
+  },
+  {
+    "id": "FH018",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Native Dancer lost only once and became an influential sire."
+  },
+  {
+    "id": "FH019",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Northern Dancer won the 1964 Kentucky Derby and became one of the most influential sires in Thoroughbred history."
+  },
+  {
+    "id": "FH020",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Count Fleet won the 1943 U.S. Triple Crown."
+  },
+  {
+    "id": "FH021",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Whirlaway won the 1941 U.S. Triple Crown."
+  },
+  {
+    "id": "FH022",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Assault won the 1946 U.S. Triple Crown and was nicknamed the Club-Footed Comet."
+  },
+  {
+    "id": "FH023",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Sir Barton became the first U.S. Triple Crown winner in 1919."
+  },
+  {
+    "id": "FH024",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Gallant Fox won the 1930 U.S. Triple Crown."
+  },
+  {
+    "id": "FH025",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Omaha won the 1935 U.S. Triple Crown and was sired by Triple Crown winner Gallant Fox."
+  },
+  {
+    "id": "FH026",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Kincsem was a Hungarian mare who retired undefeated after 54 races."
+  },
+  {
+    "id": "FH027",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Red Rum won the Grand National three times."
+  },
+  {
+    "id": "FH028",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Desert Orchid was a beloved gray steeplechaser in Britain."
+  },
+  {
+    "id": "FH029",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Arkle is remembered as one of the greatest steeplechasers."
+  },
+  {
+    "id": "FH030",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Makybe Diva won the Melbourne Cup three years in a row."
+  },
+  {
+    "id": "FH031",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Rachel Alexandra won the 2009 Preakness Stakes and was Horse of the Year."
+  },
+  {
+    "id": "FH032",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Miesque won back-to-back Breeders' Cup Mile races."
+  },
+  {
+    "id": "FH033",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Goldikova won the Breeders' Cup Mile three times."
+  },
+  {
+    "id": "FH034",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Cigar won 16 consecutive races in the 1990s."
+  },
+  {
+    "id": "FH035",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ John Henry was a tough gelding who became a fan favorite and multiple Horse of the Year."
+  },
+  {
+    "id": "FH036",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Funny Cide became a popular New York-bred gelding after winning the 2003 Kentucky Derby and Preakness."
+  },
+  {
+    "id": "FH037",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ California Chrome won the 2014 Kentucky Derby and Preakness and became a fan favorite."
+  },
+  {
+    "id": "FH038",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Barbaro won the 2006 Kentucky Derby before suffering a tragic injury in the Preakness."
+  },
+  {
+    "id": "FH039",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Smarty Jones won the 2004 Kentucky Derby and Preakness before finishing second in the Belmont."
+  },
+  {
+    "id": "FH040",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Tiznow is the only horse to win the Breeders' Cup Classic twice."
+  },
+  {
+    "id": "FH041",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Snowman was a former plow horse who became a champion show jumper."
+  },
+  {
+    "id": "FH042",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Halla won Olympic show jumping gold medals with Hans Günter Winkler."
+  },
+  {
+    "id": "FH043",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Valegro became one of the most famous dressage horses with rider Charlotte Dujardin."
+  },
+  {
+    "id": "FH044",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Totilas became a dressage superstar known for expressive movement."
+  },
+  {
+    "id": "FH045",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Bucephalus was the legendary horse of Alexander the Great."
+  },
+  {
+    "id": "FH046",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Marengo was one of Napoleon Bonaparte's famous horses."
+  },
+  {
+    "id": "FH047",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Copenhagen carried the Duke of Wellington at Waterloo."
+  },
+  {
+    "id": "FH048",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Comanche survived the Battle of the Little Bighorn and became a famous U.S. cavalry horse."
+  },
+  {
+    "id": "FH049",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Sergeant Reckless was a decorated Korean War mare who carried ammunition to Marines."
+  },
+  {
+    "id": "FH050",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Trigger was Roy Rogers' famous palomino movie horse."
+  },
+  {
+    "id": "FH051",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Silver was the Lone Ranger's famous horse."
+  },
+  {
+    "id": "FH052",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Mister Ed was the talking horse star of the classic TV sitcom."
+  },
+  {
+    "id": "FH053",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Bamboo Harvester was the main horse who played Mister Ed."
+  },
+  {
+    "id": "FH054",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Cass Ole played The Black in the 1979 film The Black Stallion."
+  },
+  {
+    "id": "FH055",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Docs Keepin Time was a black American Quarter Horse who portrayed Black Beauty in the 1994 film."
+  },
+  {
+    "id": "FH056",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Docs Keepin Time also portrayed The Black in The Adventures of the Black Stallion television series."
+  },
+  {
+    "id": "FH057",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Docs Keepin Time had the barn name Justin and became one of Hollywood's best-known equine performers."
+  },
+  {
+    "id": "FH058",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Docs Keepin Time started out as a racehorse before becoming a screen horse."
+  },
+  {
+    "id": "FH059",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Docs Keepin Time is a perfect example of how a Quarter Horse can shine far beyond the racetrack."
+  },
+  {
+    "id": "FH060",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Hidalgo was a mustang made famous by the 2004 adventure film inspired by long-distance racing legends."
+  },
+  {
+    "id": "FH061",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Joey is the fictional horse at the heart of War Horse."
+  },
+  {
+    "id": "FH062",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Spirit is the animated mustang hero of Spirit: Stallion of the Cimarron."
+  },
+  {
+    "id": "FH063",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Shadowfax is Gandalf's legendary horse in The Lord of the Rings."
+  },
+  {
+    "id": "FH064",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Sleipnir is Odin's eight-legged horse in Norse mythology."
+  },
+  {
+    "id": "FH065",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Pegasus is the winged horse of Greek mythology."
+  },
+  {
+    "id": "FH066",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Balius and Xanthus were immortal horses associated with the Greek hero Achilles."
+  },
+  {
+    "id": "FH067",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Incitatus was the famous horse of the Roman emperor Caligula."
+  },
+  {
+    "id": "FH068",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Traveller was Robert E. Lee's well-known gray horse."
+  },
+  {
+    "id": "FH069",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Cincinnati was one of Ulysses S. Grant's favorite horses."
+  },
+  {
+    "id": "FH070",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Black Jack was a riderless horse used in U.S. military funerals."
+  },
+  {
+    "id": "FH071",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Beautiful Jim Key was famous for performing remarkable learned behaviors in public exhibitions."
+  },
+  {
+    "id": "FH072",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Nijinsky won the English Triple Crown in 1970."
+  },
+  {
+    "id": "FH073",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Mill Reef was a champion racehorse and influential sire."
+  },
+  {
+    "id": "FH074",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Brigadier Gerard won 17 of 18 starts and is a British racing legend."
+  },
+  {
+    "id": "FH075",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Sea-Bird is remembered for a dominant 1965 Prix de l'Arc de Triomphe win."
+  },
+  {
+    "id": "FH076",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Enable won the Prix de l'Arc de Triomphe twice."
+  },
+  {
+    "id": "FH077",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Treve won back-to-back Prix de l'Arc de Triomphe races."
+  },
+  {
+    "id": "FH078",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Flightline retired undefeated after a dominant 2022 Breeders' Cup Classic win."
+  },
+  {
+    "id": "FH079",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Flightline was rated extremely highly after only six career starts."
+  },
+  {
+    "id": "FH080",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Monomoy Girl won Breeders' Cup Distaff races in 2018 and 2020."
+  },
+  {
+    "id": "FH081",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Beholder won three Breeders' Cup races in different years."
+  },
+  {
+    "id": "FH082",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Songbird was a champion filly known for brilliant early speed."
+  },
+  {
+    "id": "FH083",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Lady's Secret was a gray champion mare nicknamed the Iron Lady."
+  },
+  {
+    "id": "FH084",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Personal Ensign retired undefeated after 13 starts."
+  },
+  {
+    "id": "FH085",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Genuine Risk became one of the few fillies to win the Kentucky Derby."
+  },
+  {
+    "id": "FH086",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Winning Colors became one of the few fillies to win the Kentucky Derby."
+  },
+  {
+    "id": "FH087",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Regret was the first filly to win the Kentucky Derby."
+  },
+  {
+    "id": "FH088",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Go Man Go was a legendary American Quarter Horse racehorse."
+  },
+  {
+    "id": "FH089",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Easy Jet was an influential American Quarter Horse racehorse and sire."
+  },
+  {
+    "id": "FH090",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Dash For Cash became one of the most influential Quarter Horse racing sires."
+  },
+  {
+    "id": "FH091",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Peppy San Badger became a legendary cutting horse known as Little Peppy."
+  },
+  {
+    "id": "FH092",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Doc Bar became a foundation influence in cutting and performance Quarter Horses."
+  },
+  {
+    "id": "FH093",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Wimpy P-1 was the first horse registered by the American Quarter Horse Association."
+  },
+  {
+    "id": "FH094",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ King P-234 became an influential foundation American Quarter Horse sire."
+  },
+  {
+    "id": "FH095",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Hollywood Dun It became a famous reining horse and sire."
+  },
+  {
+    "id": "FH096",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Scamper was Charmayne James' legendary barrel racing horse."
+  },
+  {
+    "id": "FH097",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Bozo was a famous barrel racing horse ridden by Kristie Peterson."
+  },
+  {
+    "id": "FH098",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "legendary",
+    "text": "⭐ Sham ran second to Secretariat in the 1973 Kentucky Derby and Preakness."
+  },
+  {
+    "id": "FH099",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "rare",
+    "text": "⭐ Eclipse was an undefeated 18th-century racehorse whose name appears in many pedigrees."
+  },
+  {
+    "id": "FH100",
+    "category": "famous",
+    "categoryLabel": "Famous Horse Facts",
+    "rarity": "epic",
+    "text": "⭐ Messenger was an influential foundation sire for the Standardbred breed."
+  }
+]

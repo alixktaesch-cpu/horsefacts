@@ -1,0 +1,702 @@
+[
+  {
+    "id": "R001",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 The U.S. Triple Crown is made up of the Kentucky Derby, Preakness Stakes, and Belmont Stakes."
+  },
+  {
+    "id": "R002",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 The Kentucky Derby is traditionally run at Churchill Downs in Louisville, Kentucky."
+  },
+  {
+    "id": "R003",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The Preakness Stakes is traditionally associated with Pimlico Race Course in Maryland."
+  },
+  {
+    "id": "R004",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 The Belmont Stakes is the oldest of the three U.S. Triple Crown races."
+  },
+  {
+    "id": "R005",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 Only 13 horses have won the U.S. Triple Crown through 2026."
+  },
+  {
+    "id": "R006",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 Secretariat's 1973 Belmont Stakes win by 31 lengths is one of racing's most famous performances."
+  },
+  {
+    "id": "R007",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 Secretariat ran the 1973 Kentucky Derby in under two minutes, a record time that still stands."
+  },
+  {
+    "id": "R008",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 American Pharoah became the first U.S. Triple Crown winner in 37 years when he won in 2015."
+  },
+  {
+    "id": "R009",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 Justify won the 2018 U.S. Triple Crown while undefeated."
+  },
+  {
+    "id": "R010",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "legendary",
+    "text": "🏇 Seattle Slew won the 1977 Triple Crown while undefeated at that point in his career."
+  },
+  {
+    "id": "R011",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Affirmed and Alydar had one of racing's greatest rivalries in 1978."
+  },
+  {
+    "id": "R012",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A furlong equals one-eighth of a mile."
+  },
+  {
+    "id": "R013",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Race distances in North America are often described in furlongs."
+  },
+  {
+    "id": "R014",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A jockey's balance can affect how efficiently a racehorse moves."
+  },
+  {
+    "id": "R015",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Thoroughbreds officially share a January 1 birthday in the Northern Hemisphere for racing age purposes."
+  },
+  {
+    "id": "R016",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 In the Southern Hemisphere, many racehorses officially age on August 1."
+  },
+  {
+    "id": "R017",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A maiden race is for horses that have not yet won a race."
+  },
+  {
+    "id": "R018",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A stakes race is a higher-level race that usually attracts better horses."
+  },
+  {
+    "id": "R019",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A graded stakes race is a top-quality race with a formal grade level."
+  },
+  {
+    "id": "R020",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 Grade 1 races are among the highest level of Thoroughbred racing."
+  },
+  {
+    "id": "R021",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Turf races are run on grass."
+  },
+  {
+    "id": "R022",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Dirt races are run on a dirt racing surface."
+  },
+  {
+    "id": "R023",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Synthetic tracks are engineered surfaces designed to perform differently from dirt or turf."
+  },
+  {
+    "id": "R024",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A handicap race assigns weights to horses to try to balance the field."
+  },
+  {
+    "id": "R025",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A claiming race allows horses to be purchased for a listed claiming price."
+  },
+  {
+    "id": "R026",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A photo finish uses a special finish-line camera to determine the result."
+  },
+  {
+    "id": "R027",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A steward is an official who reviews races and enforces racing rules."
+  },
+  {
+    "id": "R028",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A paddock is the area where racehorses are saddled and shown before a race."
+  },
+  {
+    "id": "R029",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 The starting gate helps release all horses at the same time."
+  },
+  {
+    "id": "R030",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 A horse that breaks slowly may lose position at the start."
+  },
+  {
+    "id": "R031",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A front-runner likes to race near or on the lead."
+  },
+  {
+    "id": "R032",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A closer often saves energy early and finishes strongly late."
+  },
+  {
+    "id": "R033",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Pace can shape a race by deciding how much energy horses spend early."
+  },
+  {
+    "id": "R034",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A fast early pace can help late-running horses."
+  },
+  {
+    "id": "R035",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A slow early pace can make it harder for closers to catch up."
+  },
+  {
+    "id": "R036",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Blinkers can help some racehorses focus forward."
+  },
+  {
+    "id": "R037",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Racehorses often work timed training distances called workouts or breezes."
+  },
+  {
+    "id": "R038",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A breeze is a controlled timed workout, not an all-out race."
+  },
+  {
+    "id": "R039",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Racehorses build fitness through gallops, breezes, rest, and recovery."
+  },
+  {
+    "id": "R040",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 A horse's stride, lungs, heart, soundness, and mindset all matter in racing."
+  },
+  {
+    "id": "R041",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Fillies are young female racehorses."
+  },
+  {
+    "id": "R042",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Colts are young male racehorses."
+  },
+  {
+    "id": "R043",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Geldings can race but cannot be used for breeding."
+  },
+  {
+    "id": "R044",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Mares sometimes return to racing after having foals, but it depends on the individual."
+  },
+  {
+    "id": "R045",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A sire is a horse's father."
+  },
+  {
+    "id": "R046",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A dam is a horse's mother."
+  },
+  {
+    "id": "R047",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Pedigrees track ancestry and can influence breeding decisions."
+  },
+  {
+    "id": "R048",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Speed figures are tools handicappers use to compare performances."
+  },
+  {
+    "id": "R049",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A track condition can affect performance, especially when the surface is wet or deep."
+  },
+  {
+    "id": "R050",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 A sloppy track is a wet dirt track with standing water on the surface."
+  },
+  {
+    "id": "R051",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A sealed track is packed down to help water run off."
+  },
+  {
+    "id": "R052",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Turf courses can be rated firm, good, yielding, or soft depending on moisture."
+  },
+  {
+    "id": "R053",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A pony horse helps escort racehorses before and after races."
+  },
+  {
+    "id": "R054",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Exercise riders do much of the daily riding that keeps racehorses fit."
+  },
+  {
+    "id": "R055",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Grooms handle daily care such as grooming, feeding, cooling out, and monitoring behavior."
+  },
+  {
+    "id": "R056",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Hotwalkers help cool horses down after exercise."
+  },
+  {
+    "id": "R057",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Farriers are essential in racing because hoof balance affects movement and soundness."
+  },
+  {
+    "id": "R058",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Veterinary checks help protect the welfare of racehorses."
+  },
+  {
+    "id": "R059",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Racehorses are athletes, so rest days matter as much as workouts."
+  },
+  {
+    "id": "R060",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 Some retired racehorses transition into jumping, dressage, eventing, trail riding, or therapy work."
+  },
+  {
+    "id": "R061",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Off-track Thoroughbreds are often called OTTBs."
+  },
+  {
+    "id": "R062",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 The Breeders' Cup is a major international racing championship event."
+  },
+  {
+    "id": "R063",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The Breeders' Cup Classic is one of North America's most prestigious races."
+  },
+  {
+    "id": "R064",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 The Melbourne Cup is one of Australia's most famous horse races."
+  },
+  {
+    "id": "R065",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 The Prix de l'Arc de Triomphe is one of Europe's most prestigious flat races."
+  },
+  {
+    "id": "R066",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The Grand National is a famous steeplechase in Britain."
+  },
+  {
+    "id": "R067",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Steeplechase races include jumps, unlike flat races."
+  },
+  {
+    "id": "R068",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Harness racing Standardbreds usually race at the trot or pace while pulling a sulky."
+  },
+  {
+    "id": "R069",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A sulky is the lightweight cart used in harness racing."
+  },
+  {
+    "id": "R070",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 Quarter Horse racing is especially known for explosive short-distance speed."
+  },
+  {
+    "id": "R071",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A racehorse can be talented and still need the right distance, surface, and race setup."
+  },
+  {
+    "id": "R072",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Some horses prefer sprint distances, while others excel at longer routes."
+  },
+  {
+    "id": "R073",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A sprinter relies on quick acceleration and high speed over shorter distances."
+  },
+  {
+    "id": "R074",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A stayer is a horse with stamina for longer races."
+  },
+  {
+    "id": "R075",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The phrase morning line refers to the odds estimate before betting begins."
+  },
+  {
+    "id": "R076",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A favorite is the horse expected by bettors to have the best chance to win."
+  },
+  {
+    "id": "R077",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 An upset happens when a less-favored horse wins."
+  },
+  {
+    "id": "R078",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A dead heat happens when two or more horses finish in an exact tie."
+  },
+  {
+    "id": "R079",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Silks are the colorful jackets and caps worn by jockeys to identify owners."
+  },
+  {
+    "id": "R080",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 A race call is the announcer's live description of the race."
+  },
+  {
+    "id": "R081",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The winner's circle is where winning horses, riders, trainers, and owners gather after a race."
+  },
+  {
+    "id": "R082",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A horse's ears during a race can reveal focus, effort, or curiosity."
+  },
+  {
+    "id": "R083",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Some racehorses prick their ears after taking the lead, making fans think they know they won."
+  },
+  {
+    "id": "R084",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The term hand ride means the jockey is encouraging the horse mostly without using the whip."
+  },
+  {
+    "id": "R085",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A horse winning geared down means the jockey eased up near the finish because the win was secure."
+  },
+  {
+    "id": "R086",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A wire-to-wire winner leads from the start to the finish."
+  },
+  {
+    "id": "R087",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 A horse that wins by a nose wins by one of the smallest margins in racing."
+  },
+  {
+    "id": "R088",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A length is roughly the length of a horse and is used to describe winning margins."
+  },
+  {
+    "id": "R089",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A graded stakes winner is a horse that has won a graded stakes race."
+  },
+  {
+    "id": "R090",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 A black type horse has earned catalog recognition by placing or winning in important races."
+  },
+  {
+    "id": "R091",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Many racehorses have official lip tattoos or microchips for identification, depending on registry and era."
+  },
+  {
+    "id": "R092",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Microchips are now widely used for equine identification in racing and sport."
+  },
+  {
+    "id": "R093",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 The fastest horse is not always the winner; race strategy matters."
+  },
+  {
+    "id": "R094",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A good trip means a horse had a favorable path and racing position."
+  },
+  {
+    "id": "R095",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 A bad trip can include being blocked, racing wide, or getting bumped."
+  },
+  {
+    "id": "R096",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Horses can be disqualified if interference changes the outcome under the applicable rules."
+  },
+  {
+    "id": "R097",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Racehorses may train clockwise or counterclockwise depending on country and track."
+  },
+  {
+    "id": "R098",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "uncommon",
+    "text": "🏇 Racing terminology varies around the world, which makes international racing extra fun."
+  },
+  {
+    "id": "R099",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "rare",
+    "text": "🏇 Great racehorses often become legends because of both records and storylines."
+  },
+  {
+    "id": "R100",
+    "category": "racing",
+    "categoryLabel": "Horse Racing Facts",
+    "rarity": "epic",
+    "text": "🏇 Horse racing has centuries of history, but modern welfare, safety, and aftercare remain major priorities."
+  }
+]
