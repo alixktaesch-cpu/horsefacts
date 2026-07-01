@@ -1,11 +1,11 @@
 const FACT_FILES = {
-  general: "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/facts/general.json",
-  breeds: "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/facts/breeds.json",
-  famous: "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/facts/famous.json",
-  racing: "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/facts/racing.json",
-  health: "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/facts/health.json",
-  history: "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/facts/history.json",
-  funny: "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/facts/funny.json"
+  general: "https://raw.githubusercontent.com/alixktaesch-cpu/horsefacts/main/facts/general.json",
+  breeds: "https://raw.githubusercontent.com/alixktaesch-cpu/horsefacts/main/facts/breeds.json",
+  famous: "https://raw.githubusercontent.com/alixktaesch-cpu/horsefacts/main/facts/famous.json",
+  racing: "https://raw.githubusercontent.com/alixktaesch-cpu/horsefacts/main/facts/racing.json",
+  health: "https://raw.githubusercontent.com/alixktaesch-cpu/horsefacts/main/facts/health.json",
+  history: "https://raw.githubusercontent.com/alixktaesch-cpu/horsefacts/main/facts/history.json",
+  funny: "https://raw.githubusercontent.com/alixktaesch-cpu/horsefacts/main/facts/funny.json"
 };
 
 const RARITY_LABELS = {
